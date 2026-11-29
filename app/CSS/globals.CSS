@@ -135,14 +135,38 @@ nav {
 }
 
 /* layout styles */
-body{
+body {
     margin: 32px 72px;
 }
 
-.project-container{
+.project-container {
     display: flex;
     background-color: magenta;
     margin: 0px 32px;
     padding: 32px;
     flex-flow: row wrap;
+}
+
+#cc-tarot-card {
+    display: flex;
+    align-items: center;
+    background-image: url(/app/images/cc-tarot-hero.png);
+}
+
+#ritf-card {
+    display: flex;
+    align-items: center;
+    background-image: url(/app/images/RITF-cover.png);
+}
+
+#ballroom-card {
+    display: flex;
+    align-items: center;
+    background-image: url(/app/images/DublinDips_Stickers_GrandPrize.png);
+}
+
+#retellings-card {
+    display: flex;
+    align-items: center;
+    background-image: url(/app/images/retellings-homepage.png);
 }
