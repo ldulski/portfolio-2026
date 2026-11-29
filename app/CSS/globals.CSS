@@ -35,6 +35,13 @@ body {
     .dropdown-content a:hover {
         background-color: var(--baby-blue);
     }
+
+    /* project card stylings */
+    .tags {
+        background-color: transparent;
+        border: 2px solid var(--rosewood);
+        border-radius: 14px;
+    }
 }
 
 /* body.darkmode{
@@ -151,22 +158,34 @@ body {
     display: flex;
     align-items: center;
     background-image: url(/app/images/cc-tarot-hero.png);
+    background-repeat: no-repeat;
 }
 
 #ritf-card {
     display: flex;
     align-items: center;
     background-image: url(/app/images/RITF-cover.png);
+    background-repeat: no-repeat;
 }
 
 #ballroom-card {
     display: flex;
     align-items: center;
     background-image: url(/app/images/DublinDips_Stickers_GrandPrize.png);
+    background-repeat: no-repeat;
 }
 
 #retellings-card {
     display: flex;
     align-items: center;
     background-image: url(/app/images/retellings-homepage.png);
+    background-repeat: no-repeat;
+}
+
+.tags {
+    display: flex;
+    flex-flow: row nowrap;
+    margin: 0px 16px;
+
+
 }
