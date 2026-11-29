@@ -46,7 +46,7 @@ body {
     }
 
     /* project card stylings */
-    .tags > li {
+    .tags>li {
         background-color: transparent;
         border: 2px solid var(--rosewood);
         border-radius: 14px;
@@ -164,14 +164,15 @@ body {
 
 .project-container div {
     display: block;
-    max-width: 650px;
+    max-width: 750px;
 }
 
 #cc-tarot-card {
     display: flex;
     align-items: center;
     flex-flow: column wrap;
-    background-image: url(/app/images/cc-tarot-hero.png);
+    background-image: url(../images/cc-tarot-hero.png);
+    background-size: cover;
     background-repeat: no-repeat;
 }
 
@@ -179,7 +180,8 @@ body {
     display: flex;
     align-items: center;
     flex-flow: column wrap;
-    background-image: url(/app/images/RITF-cover.png);
+    background-image: url(../app/images/RITF-cover.png);
+    background-size: cover;
     background-repeat: no-repeat;
 }
 
@@ -188,6 +190,7 @@ body {
     align-items: center;
     flex-flow: column wrap;
     background-image: url(/app/images/DublinDips_Stickers_GrandPrize.png);
+    background-size: cover;
     background-repeat: no-repeat;
 }
 
@@ -196,12 +199,13 @@ body {
     align-items: center;
     flex-flow: column wrap;
     background-image: url(/app/images/retellings-homepage.png);
+    background-size: cover;
     background-repeat: no-repeat;
 }
 
-.tags > li {
+.tags>li {
     display: flex;
-    flex-flow: row wrap;
+    flex-flow: row nowrap;
     padding: 14px 16px;
     gap: 16px;
 }
