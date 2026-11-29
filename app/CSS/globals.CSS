@@ -157,10 +157,14 @@ body {
 
 .project-container {
     display: flex;
-    background-color: magenta;
     padding: 32px;
     flex-flow: row wrap;
     gap: 32px;
+}
+
+.project-container div {
+    display: block;
+    max-width: 650px;
 }
 
 #cc-tarot-card {
