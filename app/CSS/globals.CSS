@@ -133,3 +133,16 @@ nav {
     display: block;
     text-align: left;
 }
+
+/* layout styles */
+body{
+    margin: 32px 72px;
+}
+
+.project-container{
+    display: flex;
+    background-color: magenta;
+    margin: 0px 32px;
+    padding: 32px;
+    flex-flow: row wrap;
+}
