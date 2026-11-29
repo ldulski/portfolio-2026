@@ -17,6 +17,15 @@ body {
         color: var(--lightmode-text);
     }
 
+    #returnBtn {
+        background-color: var(--olive-green);
+        color: var(--spring-wood);
+    }
+
+    #returnBtn:hover {
+        background-color: var(--rosewood);
+    }
+
     /* nav + footer colors */
     .dropdown .dropbtn {
         background-color: var(--rosewood);
@@ -149,7 +158,7 @@ body {
 .project-container {
     display: flex;
     background-color: magenta;
-    margin: 0px 32px;
+    margin: 32px;
     padding: 32px;
     flex-flow: row wrap;
 }
@@ -186,6 +195,15 @@ body {
     display: flex;
     flex-flow: row nowrap;
     margin: 0px 16px;
+}
 
-
+#returnbtn {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 30px;
+    z-index: 99;
+    cursor: pointer;
+    padding: 16px;
+    border-radius: 14px;
 }
