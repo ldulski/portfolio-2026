@@ -165,6 +165,7 @@ body {
 .project-container div {
     display: block;
     max-width: 750px;
+    background-color: magenta;
 }
 
 #cc-tarot-card {
