@@ -157,9 +157,16 @@ body {
     margin: 32px 72px;
 }
 
+img.logo {
+    max-width: 350px;
+    max-height: auto;
+}
 
-/* index project cards */
-div.project-container {
+
+/* project photo grid */
+
+
+/* div.project-container {
     display: flex;
     margin: 0px;
     flex-flow: column wrap;
@@ -216,7 +223,7 @@ div.project-container {
     justify-content: space-around;
     padding: 5px 10px;
     gap: 16px;
-}
+} */
 
 #returnbtn {
     display: none;
