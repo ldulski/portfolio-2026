@@ -155,17 +155,20 @@ body {
     margin: 32px 72px;
 }
 
+
+/* index project cards */
 div.project-container {
     display: flex;
     margin: 0px;
-    padding: 32px;
     flex-flow: column wrap;
     gap: 32px;
 }
 
 .project-cards {
     display: block;
-    max-width: 850px;
+    padding: 32px;
+    max-width: 750px;
+    max-height: auto;
 }
 
 #cc-tarot-card {
@@ -204,9 +207,9 @@ div.project-container {
     background-repeat: no-repeat;
 }
 
-.tags>li {
+li.tags {
     display: flex;
-    flex-flow: row nowrap;
+    flex-flow: row wrap;
     align-items: center;
     justify-content: space-around;
     padding: 5px 10px;
