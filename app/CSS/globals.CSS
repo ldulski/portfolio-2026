@@ -171,6 +171,7 @@ body {
 }
 
 figure {
+    position: relative;
     overflow: hidden;
 }
 
@@ -183,7 +184,35 @@ figure img {
 
 figcaption {
     font-family: var(--font-body);
+    position: absolute;
+    bottom: 5%;
+    left: 2%;
+    right: 2%;
+    z-index: 2;
 }
+
+figure::after{
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, transparent 60%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: 1;
+}
+
+figure:hover::after{
+    opacity: 1;
+}
+
+figure:hover p{
+    opacity: 1;
+}
+
+figure:hover p{
+    transform: translateY(-5px);
+}
+
 
 /* div.project-container {
     display: flex;
