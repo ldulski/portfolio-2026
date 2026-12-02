@@ -113,12 +113,14 @@ nav {
     display: flex;
     flex-flow: row wrap;
     align-items: center;
-    justify-content: space-evenly;
+    justify-content: space-between;
     overflow: hidden;
 }
 
-.nav-social-icons{
-    gap: 0.75rem;
+a.nav-social-icons {
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 16px;
 }
 
 .dropdown {
@@ -183,7 +185,7 @@ figure {
 figure img {
     max-width: 50%;
     max-height: auto;
-    object-fit: cover;
+    object-fit: contain;
     display: block;
 }
 
@@ -196,25 +198,25 @@ figcaption {
     z-index: 2;
 }
 
-figure::after{
+figure::after {
     content: '';
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, transparent 60%);
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, transparent 60%);
     opacity: 0;
     transition: opacity 0.4s ease;
     z-index: 1;
 }
 
-figure:hover::after{
+figure:hover::after {
     opacity: 1;
 }
 
-figure:hover p{
+figure:hover p {
     opacity: 1;
 }
 
-figure:hover p{
+figure:hover p {
     transform: translateY(-5px);
 }
 
