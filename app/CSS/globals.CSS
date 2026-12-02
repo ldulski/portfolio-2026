@@ -49,11 +49,11 @@ body {
      }
 
     /* project card stylings */
-    .tags>li {
+    /* .tags>li {
         background-color: transparent;
         border: 2px solid var(--rosewood);
         border-radius: 14px;
-    }
+    } */
 }
 
 /* body.darkmode{
@@ -120,7 +120,7 @@ nav {
     overflow: hidden;
 }
 
-a.nav-social-icons {
+.nav-social-icons a {
     display: flex;
     flex-flow: row nowrap;
     gap: 16px;
