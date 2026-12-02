@@ -162,9 +162,26 @@ img.logo {
     max-height: auto;
 }
 
-
 /* project photo grid */
+.project-photogrid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto;
+    gap: 0.75rem;
+}
+figure{
+    overflow: hidden;
+}
+figure > img {
+    max-width: 100%;
+    max-height: auto;
+    object-fit: cover;
+    display: block;
+}
 
+figcaption{
+    font-family: var(--font-body);
+}
 
 /* div.project-container {
     display: flex;
