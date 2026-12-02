@@ -157,14 +157,14 @@ body {
 
 .project-container {
     display: flex;
-    padding: 32px;
+    /* padding: 32px; */
     flex-flow: row wrap;
     gap: 32px;
 }
 
 .project-container div {
     display: block;
-    max-width: 750px;
+    max-width: 850px;
     background-color: magenta;
 }
 
@@ -181,7 +181,7 @@ body {
     display: flex;
     align-items: center;
     flex-flow: column wrap;
-    background-image: url(../app/images/RITF-cover.png);
+    background-image: url(../images/RITF-cover.png);
     background-size: cover;
     background-repeat: no-repeat;
 }
@@ -190,7 +190,7 @@ body {
     display: flex;
     align-items: center;
     flex-flow: column wrap;
-    background-image: url(/app/images/DublinDips_Stickers_GrandPrize.png);
+    background-image: url(../images/DublinDips_Stickers_GrandPrize.png);
     background-size: cover;
     background-repeat: no-repeat;
 }
@@ -199,16 +199,17 @@ body {
     display: flex;
     align-items: center;
     flex-flow: column wrap;
-    background-image: url(/app/images/retellings-homepage.png);
+    background-image: url(../images/retellings-homepage.png);
     background-size: cover;
     background-repeat: no-repeat;
 }
 
-.tags>li {
+.tags > li {
     display: flex;
-    flex-flow: row nowrap;
+    flex-flow: column nowrap;
     align-items: center;
-    padding: 14px 16px;
+    justify-content: space-around;
+    padding: 5px 10px;
     gap: 16px;
 }
 
