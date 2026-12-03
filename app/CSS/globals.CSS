@@ -58,12 +58,6 @@ body {
         color: var(--spring-wood);
     }
 
-    /* project card stylings */
-    /* .tags>li {
-        background-color: transparent;
-        border: 2px solid var(--rosewood);
-        border-radius: 14px;
-    } */
 }
 
 /* body.darkmode{
@@ -130,7 +124,7 @@ nav {
     overflow: hidden;
 }
 
-.nav-social-icons a {
+div.nav-social-icons {
     display: flex;
     flex-flow: column nowrap;
     padding: 14px 16px;
@@ -170,6 +164,12 @@ button.dropbtn {
     gap: 0.25rem;
 }
 
+footer{
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+    justify-content: space-around;
+}
 
 
 /* layout styles */
@@ -204,16 +204,11 @@ figure img {
 
 figcaption {
     font-family: var(--font-body);
-    opacity: 0;
     position: absolute;
     bottom: 5%;
     left: 2%;
     right: 2%;
     z-index: 2;
-}
-
-figcaption:hover {
-    opacity: 1;
 }
 
 figure::after {
