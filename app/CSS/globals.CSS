@@ -294,6 +294,7 @@ div.card:hover {
 
 .card-back {
     display: flex;
+    flex-flow: column wrap;
     justify-content: center;
     align-items: center;
     transform: rotateY(180deg);
