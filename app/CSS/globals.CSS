@@ -123,7 +123,7 @@ nav {
     overflow: hidden;
 }
 
-div.nav-social-icons, footer.nav-social-icons {
+div.nav-social-icons, ul.nav-social-icons {
     display: flex;
     flex-flow: row nowrap;
     padding: 14px 16px;
