@@ -268,7 +268,6 @@ figure:hover p {
 /* about page layout styles */
 
 section.card-wrapper {
-    /* margin: 32px 0px; */
     perspective: 3000px;
 }
 
@@ -314,6 +313,6 @@ div.card-info {
 }
 
 .card-front {
-    background-image: url(/app/images/porfolio-callingcard_v1.png);
+    background-image: url(../app/images/porfolio-callingcard_v1.png);
     background-size: cover;
 }
