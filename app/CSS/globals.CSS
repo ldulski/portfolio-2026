@@ -13,8 +13,13 @@ body {
     color: var(--lightmode-text);
 
     /* global color stylings */
-    a {
+    a{
         color: var(--lightmode-text);
+    }
+
+    a:hover{
+        color: var(--olive-green);
+
     }
 
     .link-inverted {
