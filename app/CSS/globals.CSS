@@ -17,6 +17,10 @@ body {
         color: var(--lightmode-text);
     }
 
+    .link-inverted {
+        color: var(--spring-wood);
+    }
+
     #returnBtn {
         background-color: var(--olive-green);
         color: var(--spring-wood);
@@ -37,10 +41,10 @@ body {
         color: var(--lightmode-text);
     }
 
-    .dropbtn:hover{
+    .dropbtn:hover {
         color: var(--olive-green);
     }
-    
+
 
     .dropdown:hover {
         background-color: var(--baby-blue);
@@ -49,9 +53,10 @@ body {
     .dropdown-content a:hover {
         background-color: var(--baby-blue);
     }
-     figcaption p {
+
+    figcaption p {
         color: var(--spring-wood);
-     }
+    }
 
     /* project card stylings */
     /* .tags>li {
