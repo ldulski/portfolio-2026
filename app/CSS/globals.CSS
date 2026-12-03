@@ -36,7 +36,7 @@ body {
         color: var(--spring-wood);
     }
 
-    .dropbtn {
+    button.dropbtn {
         background-color: var(--lightmode-bg);
         color: var(--lightmode-text);
     }
@@ -160,9 +160,8 @@ nav {
     transform: translateY(0);
 }
 
-.dropbtn {
+button.dropbtn {
     border: none;
-    /* padding: 14px 16px; */
     font-family: var(--nav);
 }
 
@@ -197,7 +196,7 @@ figure {
 }
 
 figure img {
-    max-width: 50%;
+    max-width: 100%;
     max-height: auto;
     object-fit: fill;
     display: block;
@@ -205,11 +204,16 @@ figure img {
 
 figcaption {
     font-family: var(--font-body);
+    opacity: 0;
     position: absolute;
     bottom: 5%;
     left: 2%;
     right: 2%;
     z-index: 2;
+}
+
+figcaption:hover {
+    opacity: 1;
 }
 
 figure::after {
@@ -234,65 +238,6 @@ figure:hover p {
     transform: translateY(-5px);
 }
 
-
-/* div.project-container {
-    display: flex;
-    margin: 0px;
-    flex-flow: column wrap;
-    gap: 32px;
-}
-
-.project-cards {
-    display: block;
-    padding: 32px;
-    max-width: 750px;
-    max-height: auto;
-}
-
-#cc-tarot-card {
-    display: flex;
-    align-items: center;
-    flex-flow: column wrap;
-    background-image: url(../images/cc-tarot-hero.png);
-    background-size: cover;
-    background-repeat: no-repeat;
-}
-
-#ritf-card {
-    display: flex;
-    align-items: center;
-    flex-flow: column wrap;
-    background-image: url(../images/RITF-cover.png);
-    background-size: cover;
-    background-repeat: no-repeat;
-}
-
-#ballroom-card {
-    display: flex;
-    align-items: center;
-    flex-flow: column wrap;
-    background-image: url(../images/DublinDips_Stickers_GrandPrize.png);
-    background-size: cover;
-    background-repeat: no-repeat;
-}
-
-#retellings-card {
-    display: flex;
-    align-items: center;
-    flex-flow: column wrap;
-    background-image: url(../images/retellings-homepage.png);
-    background-size: cover;
-    background-repeat: no-repeat;
-}
-
-.tags li {
-    display: flex;
-    flex-flow: row wrap;
-    align-items: center;
-    justify-content: space-around;
-    padding: 5px 10px;
-    gap: 16px;
-} */
 
 #returnbtn {
     display: none;
