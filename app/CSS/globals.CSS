@@ -264,7 +264,7 @@ section.card-wrapper {
 }
 
 div.card {
-    max-width: 1080px;
+    max-width: 100%;
     height: auto;
     transform-style: preserve-3d;
     transition: transform .8s ease-in-out;
@@ -285,8 +285,11 @@ div.card:hover {
 
 }
 
-.card-back img {
+.card-back{
+    background-image: url(../images/porfolio-callingcard_v1.png);
+}
+/* .card-back img {
     max-width: 100%;
     max-height: auto;
     object-fit: fill;
-}
+} */
