@@ -288,10 +288,11 @@ div.card:hover {
     backface-visibility: hidden;
 }
 
-.card-front {
-    padding: 32px;
+.card-back {
     display: flex;
-    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+    transform: rotateY(180deg);
 }
 
 div.card-subheader {
@@ -301,13 +302,11 @@ div.card-subheader {
     justify-content: center;
 }
 
-.card-back {
+div.card-info {
+    max-width: 450px;
+}
+
+.card-front {
     background-image: url(../images/porfolio-callingcard_v1.png);
     background-size: cover;
 }
-
-/* .card-back img {
-    max-width: 100%;
-    max-height: auto;
-    object-fit: fill;
-} */
