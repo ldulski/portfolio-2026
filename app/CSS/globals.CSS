@@ -196,6 +196,10 @@ body {
     max-height: auto;
 }
 
+section{
+    margin: 32px 0px;
+}
+
 /* project photo grid */
 .project-photogrid {
     display: grid;
@@ -294,6 +298,7 @@ div.card:hover {
     justify-content: center;
     align-items: center;
     transform: rotateY(180deg);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
 }
 
 div.card-subheader {
