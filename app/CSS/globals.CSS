@@ -196,7 +196,7 @@ body {
     max-height: auto;
 }
 
-section{
+section {
     margin: 32px 0px;
 }
 
@@ -312,7 +312,7 @@ div.card-info {
     max-width: 750px;
 }
 
-.card-front {
-    background-image: url(../app/images/porfolio-callingcard_v1.png);
-    background-size: cover;
+div.card-front img {
+    object-fit: cover;
+    width: 100%;
 }
