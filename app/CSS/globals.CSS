@@ -264,7 +264,7 @@ figure:hover p {
 /* about page layout styles */
 
 section.card-wrapper {
-    margin: 32px 0px;
+    /* margin: 32px 0px; */
     perspective: 3000px;
 }
 
@@ -304,7 +304,7 @@ div.card-subheader {
 }
 
 div.card-info {
-    max-width: 450px;
+    max-width: 750px;
 }
 
 .card-front {
