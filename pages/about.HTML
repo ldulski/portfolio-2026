@@ -12,20 +12,26 @@
 </head>
 <body>
     <nav>
-        <ul>
-            <li><a href="../pages/about.HTML">About Me</a></li>
-            <li><button class="dropbtn">Projects
-                <i class="fa fa-caret-down"></i>
-            </button></li>
-            <div class="dropdown-content">
-                <a href="../pages/ritf.HTML">Rotten is the Fruit</a>
-                <a href="../pages/cc-tarot.html">Community & Connection Tarot</a>
-                <a href="../pages/retellings.html">Retellings</a>
-                <a href="../pages/ballroom.html">Ballroom Scene</a>
+        <a href="../portfolio-2026/pages/about.HTML">About Me</a>
+        <div class="dropdown" data-dropdown>
+            <button class="dropbtn" data-dropdown-button>Selected Projects</button>
+                <div class="dropdown-menu">
+                    <ul class="dropdown-content">
+                        <li><a href="../portfolio-2026/pages/ritf.HTML">Rotten is the Fruit</a></li>
+                        <li><a href="../portfolio-2026/pages/cc-tarot.html">Community & Connection Tarot</a></li>
+                        <li><a href="../portfolio-2026/pages/retellings.html">Retellings</a></li>
+                        <li><a href="../portfolio-2026/pages/ballroom.html">Ballroom Scene</a></li>
+                    </ul>
+                </div>
             </div>
-            <li class="logo"><a href="/index.html"><img src=""></a></li>
-            <li><a href="../pages/contact.html">Contact</a></li>
-        </ul>
+        <a class="logo" href="../portfolio-2026/index.html"><img src="../portfolio-2026/app/images/crest-draft.png" alt="decorative image"></a>
+        <a href="../portfolio-2026/pages/contact.html">Contact</a>
+        <div class="nav-social-icons">
+            <a href="https://github.com/ldulski" target="_blank"><i data-feather="github"></i></a>
+            <a href="https://www.linkedin.com/in/logan-dulski-a34032164/" target="_blank"><i data-feather="linkedin"></i></a>
+            <a href="https://www.instagram.com/loganstjohn.png/" target="_blank"><i data-feather="instagram"></i></a>
+
+        </div>
     </nav>
     <section>
         <div class="card-front" id="cardFront">        
@@ -59,9 +65,11 @@
     </section>
     <footer>
         <p class="small-text">2026 Logan St. John. All Rights reserved</p>
-        <ul>
-            <li><i></i></li>
+        <ul class="nav-social-icons">
+            <li><i data-feather="github"></i></li>
+            <li><i data-feather="linkedin"></i></li>
+            <li><i data-feather="instagram"></i></li>
         </ul>
-    </footer> 
+    </footer>
 </body>
 </html>

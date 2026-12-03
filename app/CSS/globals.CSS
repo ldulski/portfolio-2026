@@ -126,7 +126,7 @@ nav {
 
 div.nav-social-icons {
     display: flex;
-    flex-flow: column nowrap;
+    flex-flow: row nowrap;
     padding: 14px 16px;
     gap: 16px;
 }
