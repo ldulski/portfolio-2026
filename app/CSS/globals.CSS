@@ -188,8 +188,9 @@ a.btn-primary {
 div.project-container {
     display: flex;
     flex-flow: row wrap;
-    gap: 15px;
+    gap: 32px;
     padding: 0;
+    margin:0;
     justify-content: space-around;
 }
 
@@ -215,7 +216,7 @@ div.project-content {
     gap: 10px;
     display: flex;
     flex-flow: column nowrap;
-    max-width: 500px;
+    /* max-width: 500px; */
 }
 
 img.project-img {
@@ -227,7 +228,7 @@ img.project-img {
 a.project-tags {
     padding: 14px 16px;
     border-radius: 15px;
-    max-width: 275px;
+    max-width: 300px;
     text-align: center;
     font-size: var(--body);
     font-family: var(--font-body);
