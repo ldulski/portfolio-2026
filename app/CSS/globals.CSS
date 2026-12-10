@@ -39,22 +39,23 @@ body {
 
     /* project section colors */
 
-    div.project-card{
+    div.project-card {
         background-color: var(--olive-green), opacity 0.75;
         color: var(--lightmode-text);
 
     }
 
-    div.project-card:hover{
+    div.project-card:hover {
         background-color: var(--olive-green), opacity 1;
         color: var(--lightmode-text);
 
     }
-    
+
     a.project-tags {
         background-color: var(--rosewood);
         color: var(--spring-wood);
     }
+
     /* about page colors */
     div.card {
         border: solid 1.5px var(--rosewood);
@@ -131,7 +132,9 @@ nav {
 }
 
 div.nav-links {
-    padding: 0px 15px;
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 15;
 }
 
 div.nav-social-icons,
@@ -139,7 +142,7 @@ ul.nav-social-icons {
     display: flex;
     flex-flow: row nowrap;
     padding: 14px 16px;
-    gap: 16px;
+    gap: 15px;
 }
 
 footer {
@@ -183,7 +186,7 @@ div.project-card:hover {
     transform-origin: 50% 50% 0px;
 }
 
-div.project-content{
+div.project-content {
     gap: 10px;
 }
 
