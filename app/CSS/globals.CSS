@@ -26,6 +26,12 @@ body {
         color: var(--spring-wood);
     }
 
+    a.btn-primary {
+        background-color: transparent;
+        border: 1px solid var(--rosewood);
+        color: var(--rosewood);
+    }
+
     button#returnBtn {
         background-color: var(--olive-green);
         color: var(--spring-wood);
@@ -168,6 +174,14 @@ section {
     margin: 32px 0px;
 }
 
+a.btn-primary {
+    font-family: var(--font-body);
+    font-size: var(--button);
+    padding: 14px 16px;
+    border-radius: 15px;
+    max-width: 275px;
+}
+
 /* project section */
 div.project-container {
     display: flex;
@@ -181,7 +195,7 @@ div.project-card {
     display: flex;
     flex-flow: column wrap;
     max-width: 750px;
-    height: 800px;
+    height: 850px;
     gap: 32px;
     padding: 20px;
     overflow: hidden;
