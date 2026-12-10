@@ -22,6 +22,11 @@ body {
 
     }
 
+    a.project-tags{
+        background-color: var(--rosewood);
+        color: var(--spring-wood);
+    }
+
     .link-inverted {
         color: var(--spring-wood);
     }
@@ -36,31 +41,7 @@ body {
     }
 
     /* nav + footer colors */
-    .dropdown {
-        background-color: var(--rosewood);
-        color: var(--spring-wood);
-    }
 
-    button.dropbtn {
-        background-color: var(--lightmode-bg);
-        color: var(--lightmode-text);
-    }
-
-    .dropbtn:hover {
-        color: var(--olive-green);
-    }
-
-    .dropdown:hover {
-        background-color: var(--baby-blue);
-    }
-
-    .dropdown-content a:hover {
-        background-color: var(--baby-blue);
-    }
-
-    figcaption p {
-        color: var(--spring-wood);
-    }
 
     /* about page colors */
     div.card {
@@ -133,11 +114,11 @@ nav {
     display: flex;
     flex-flow: row wrap;
     align-items: center;
-    justify-content: space-around;
+    justify-content: space-between;
     overflow: hidden;
 }
 
-.nav-links{
+.nav-links {
     padding: 0px 15px;
 }
 
@@ -172,8 +153,32 @@ section {
 }
 
 /* project section */
+.project-card {
+    display: flex;
+    flex-flow: column wrap;
+    max-width: 500px;
+    height: 500px;
+    gap: 15px;
+    padding: 20px;
+    overflow: hidden;
+    position: relative;
+}
 
+img.project-img {
+    width: 100%;
+    height: auto;
+}
 
+a.project-tags {
+    width: 150px;
+    height: auto;
+    padding: 14px 6px;
+    border-radius: 15px;
+    font-size: var(--tag);
+    font-family: var(--font-body);
+}
+
+/* additional elements */
 
 button#returnbtn {
     display: none;
@@ -188,7 +193,7 @@ button#returnbtn {
     border-radius: 14px;
 }
 
-#portfolio-banner{
+#portfolio-banner {
     max-width: 350px;
     height: auto;
     z-index: 99;
