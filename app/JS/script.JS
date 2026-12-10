@@ -1,23 +1,23 @@
 console.log('Hello All!');
 
 // dropdown menu 
-document.addEventListener('click', e => {
-  const isDropdownBtn = e.target.matches("data-dropdown-button");
+// document.addEventListener('click', e => {
+//   const isDropdownBtn = e.target.matches("data-dropdown-button");
   
-  //are we inside of the dropdown btn?
-  if (!isDropdownBtn && e.target.closest('[data-dropdown]') != null) return
+//   //are we inside of the dropdown btn?
+//   if (!isDropdownBtn && e.target.closest('[data-dropdown]') != null) return
 
-  let currentDropdown
-  if(isDropdownBtn) {
-    currentDropdown = e.target.closest('[data-dropdown]')
-    currentDropdown.classlist.toggle('active')
-  }
-//adding the active class
-  document.querySelectorAll("[data-dropdown].active").forEach(dropdown =>{
-    if (dropdown === currentDropdown) return
-    dropdown.classList.remove('active')
-  })
-})
+//   let currentDropdown
+//   if(isDropdownBtn) {
+//     currentDropdown = e.target.closest('[data-dropdown]')
+//     currentDropdown.classlist.toggle('active')
+//   }
+// //adding the active class
+//   document.querySelectorAll("[data-dropdown].active").forEach(dropdown =>{
+//     if (dropdown === currentDropdown) return
+//     dropdown.classList.remove('active')
+//   })
+// })
 
 
 //return to top button
