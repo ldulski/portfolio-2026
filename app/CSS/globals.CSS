@@ -156,7 +156,7 @@ footer {
     display: flex;
     flex-flow: row nowrap;
     align-items: center;
-    justify-content: space-around;
+    justify-content: space-between;
 }
 
 
@@ -181,7 +181,7 @@ a.btn-primary {
     text-align: center;
     padding: 14px 16px;
     border-radius: 15px;
-    max-width: 275px;
+    max-width: 350px;
 }
 
 /* project section */
@@ -198,7 +198,7 @@ div.project-card {
     display: flex;
     flex-flow: column wrap;
     max-width: 750px;
-    height: 700px;
+    height: 750px;
     gap: 32px;
     padding: 20px;
     margin: 0;
@@ -233,6 +233,7 @@ a.project-tags {
 /* additional elements */
 
 button#returnBtn {
+    display: none;
     position: fixed;
     bottom: 40px;
     right: 30px;
