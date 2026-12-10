@@ -22,27 +22,39 @@ body {
 
     }
 
-    a.project-tags {
-        background-color: var(--rosewood);
-        color: var(--spring-wood);
-    }
-
     .link-inverted {
         color: var(--spring-wood);
     }
 
-    #returnBtn {
+    button#returnBtn {
         background-color: var(--olive-green);
         color: var(--spring-wood);
     }
 
-    #returnBtn:hover {
+    button#returnBtn:hover {
         background-color: var(--rosewood);
     }
 
     /* nav + footer colors */
 
+    /* project section colors */
 
+    div.project-card{
+        background-color: var(--olive-green), opacity 0.75;
+        color: var(--lightmode-text);
+
+    }
+
+    div.project-card:hover{
+        background-color: var(--olive-green), opacity 1;
+        color: var(--lightmode-text);
+
+    }
+    
+    a.project-tags {
+        background-color: var(--rosewood);
+        color: var(--spring-wood);
+    }
     /* about page colors */
     div.card {
         border: solid 1.5px var(--rosewood);
@@ -118,7 +130,7 @@ nav {
     overflow: hidden;
 }
 
-.nav-links {
+div.nav-links {
     padding: 0px 15px;
 }
 
@@ -153,7 +165,7 @@ section {
 }
 
 /* project section */
-.project-card {
+div.project-card {
     display: flex;
     flex-flow: column wrap;
     max-width: 500px;
@@ -165,10 +177,14 @@ section {
     border-radius: 15px;
 }
 
-.project-card:hover {
+div.project-card:hover {
     will-change: auto;
     transform: none;
     transform-origin: 50% 50% 0px;
+}
+
+div.project-content{
+    gap: 10px;
 }
 
 img.project-img {
@@ -177,20 +193,17 @@ img.project-img {
 }
 
 a.project-tags {
-    width: 150px;
-    height: auto;
     padding: 14px 6px;
     border-radius: 15px;
-    font-size: var(--tag);
+    font-size: var(--body);
     font-family: var(--font-body);
 }
 
 /* additional elements */
 
 button#returnbtn {
-    display: none;
     position: fixed;
-    bottom: 20px;
+    bottom: 40px;
     right: 30px;
     z-index: 99;
     cursor: pointer;
@@ -198,6 +211,8 @@ button#returnbtn {
     border: none;
     outline: none;
     border-radius: 14px;
+    font-family: var(--font-body);
+    font-size: var(--button);
 }
 
 #portfolio-banner {
