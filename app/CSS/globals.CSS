@@ -306,3 +306,16 @@ div.card-front img {
     object-fit: cover;
     width: 100%;
 }
+
+/* accessibility page */
+section.accessibility-section{
+    display: flex;
+    flex-flow: row nowrap;
+
+}
+section.accessibility-section aside{
+    display: flex;
+    flex-flow: column wrap;
+    gap: 15px;
+    max-width: 350px;
+}
