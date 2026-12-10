@@ -22,7 +22,7 @@ body {
 
     }
 
-    a.project-tags{
+    a.project-tags {
         background-color: var(--rosewood);
         color: var(--spring-wood);
     }
@@ -157,11 +157,18 @@ section {
     display: flex;
     flex-flow: column wrap;
     max-width: 500px;
-    height: 500px;
+    height: 750px;
     gap: 15px;
     padding: 20px;
     overflow: hidden;
     position: relative;
+    border-radius: 15px;
+}
+
+.project-card:hover {
+    will-change: auto;
+    transform: none;
+    transform-origin: 50% 50% 0px;
 }
 
 img.project-img {
