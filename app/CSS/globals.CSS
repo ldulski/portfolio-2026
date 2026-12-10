@@ -198,7 +198,7 @@ div.project-card {
     display: flex;
     flex-flow: column wrap;
     max-width: 750px;
-    height: 750px;
+    height: 775px;
     gap: 32px;
     padding: 20px;
     margin: 0;
