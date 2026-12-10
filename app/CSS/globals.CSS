@@ -132,9 +132,10 @@ nav {
 }
 
 div.nav-links {
+    padding: 0px 15px;
     display: flex;
-    flex-flow: row nowrap;
-    gap: 15;
+    gap: 15px;
+    align-items: center;
 }
 
 div.nav-social-icons,
@@ -168,11 +169,20 @@ section {
 }
 
 /* project section */
+div.project-container {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 32px;
+    padding: 0;
+    justify-content: space-around;
+    align-items: center;
+}
+
 div.project-card {
     display: flex;
     flex-flow: column wrap;
     max-width: 500px;
-    height: 750px;
+    height: 575px;
     gap: 15px;
     padding: 20px;
     overflow: hidden;
