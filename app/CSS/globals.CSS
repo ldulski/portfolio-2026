@@ -181,9 +181,9 @@ div.project-container {
 div.project-card {
     display: flex;
     flex-flow: column wrap;
-    max-width: 550px;
-    height: 600px;
-    gap: 20px;
+    max-width: 700px;
+    height: 650px;
+    gap: 32px;
     padding: 20px;
     overflow: hidden;
     position: relative;
@@ -197,9 +197,10 @@ div.project-card:hover {
 }
 
 div.project-content {
+    gap: 10px;
     display: flex;
     flex-flow: column nowrap;
-    gap: 15px;
+    max-width: 500px;
 }
 
 img.project-img {
@@ -209,8 +210,10 @@ img.project-img {
 }
 
 a.project-tags {
-    padding: 14px 6px;
+    padding: 14px 16px;
     border-radius: 15px;
+    max-width: 255px;
+    text-align: center;
     font-size: var(--body);
     font-family: var(--font-body);
 }
