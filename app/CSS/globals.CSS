@@ -237,8 +237,8 @@ button#returnbtn {
 #portfolio-banner {
     max-width: 350px;
     height: auto;
-    z-index: 99;
-    position: fixed;
+    /* z-index: 99; */
+    position: relative;
 }
 
 /* about page layout styles */
