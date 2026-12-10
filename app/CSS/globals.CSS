@@ -172,17 +172,16 @@ section {
 div.project-container {
     display: flex;
     flex-flow: row wrap;
-    gap: 32px;
+    gap: 15px;
     padding: 0;
     justify-content: space-around;
-    align-items: center;
 }
 
 div.project-card {
     display: flex;
     flex-flow: column wrap;
     max-width: 750px;
-    height: 750px;
+    height: 800px;
     gap: 32px;
     padding: 20px;
     overflow: hidden;
@@ -212,7 +211,7 @@ img.project-img {
 a.project-tags {
     padding: 14px 16px;
     border-radius: 15px;
-    max-width: 255px;
+    max-width: 275px;
     text-align: center;
     font-size: var(--body);
     font-family: var(--font-body);
@@ -237,7 +236,7 @@ button#returnbtn {
 #portfolio-banner {
     max-width: 350px;
     height: auto;
-    /* z-index: 99; */
+    z-index: 99;
     position: relative;
 }
 
