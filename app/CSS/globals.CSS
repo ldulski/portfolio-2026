@@ -200,59 +200,11 @@ section {
     margin: 32px 0px;
 }
 
-/* project photo grid */
-.project-photogrid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: auto;
-    gap: 0.75rem;
-}
-
-figure {
-    position: relative;
-    overflow: hidden;
-}
-
-figure img {
-    max-width: 100%;
-    max-height: auto;
-    object-fit: fill;
-    display: block;
-}
-
-figcaption {
-    font-family: var(--font-body);
-    position: absolute;
-    bottom: 5%;
-    left: 2%;
-    right: 2%;
-    z-index: 2;
-}
-
-figure::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, transparent 60%);
-    opacity: 0;
-    transition: opacity 0.4s ease;
-    z-index: 1;
-}
-
-figure:hover::after {
-    opacity: 1;
-}
-
-figure:hover p {
-    opacity: 1;
-}
-
-figure:hover p {
-    transform: translateY(-5px);
-}
+/* project section */
 
 
-#returnbtn {
+
+button#returnbtn {
     display: none;
     position: fixed;
     bottom: 20px;
@@ -266,8 +218,10 @@ figure:hover p {
 }
 
 #portfolio-banner{
-    max-width: 150px;
+    max-width: 350px;
     height: auto;
+    z-index: 99;
+    position: fixed;
 }
 
 /* about page layout styles */
