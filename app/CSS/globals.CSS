@@ -265,6 +265,11 @@ figure:hover p {
     border-radius: 14px;
 }
 
+#portfolio-banner{
+    max-width: 150px;
+    height: auto;
+}
+
 /* about page layout styles */
 
 section.card-wrapper {
