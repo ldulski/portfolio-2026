@@ -235,7 +235,7 @@ a.project-tags {
 
 /* additional elements */
 
-button#returnbtn {
+button#returnBtn {
     position: fixed;
     bottom: 40px;
     right: 30px;
