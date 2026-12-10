@@ -198,19 +198,15 @@ div.project-card {
     display: flex;
     flex-flow: column wrap;
     max-width: 750px;
-    height: 850px;
+    height: 700px;
     gap: 32px;
     padding: 20px;
+    margin: 0;
     overflow: hidden;
     position: relative;
     border-radius: 15px;
 }
 
-div.project-card:hover {
-    will-change: auto;
-    transform: none;
-    transform-origin: 50% 50% 0px;
-}
 
 div.project-content {
     gap: 10px;
@@ -247,7 +243,7 @@ button#returnBtn {
     outline: none;
     border-radius: 14px;
     font-family: var(--font-body);
-    font-size: var(--button);
+    font-size: var(--small);
 }
 
 #portfolio-banner {
