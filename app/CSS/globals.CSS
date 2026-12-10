@@ -40,13 +40,13 @@ body {
     /* project section colors */
 
     div.project-card {
-        background-color: var(--olive-green), opacity 0.75;
+        background-color: magenta;
         color: var(--lightmode-text);
 
     }
 
     div.project-card:hover {
-        background-color: var(--olive-green), opacity 1;
+        background-color: var(--olive-green);
         color: var(--lightmode-text);
 
     }
