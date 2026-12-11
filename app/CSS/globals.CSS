@@ -80,9 +80,10 @@ body {
     th {
         background-color: var(--rosewood);
         color: var(--spring-wood);
+        border: 0.125rem solid var(--rosewood);
     }
 
-    tr {
+    tr, td {
         border: 0.125rem solid var(--rosewood);
     }
 
