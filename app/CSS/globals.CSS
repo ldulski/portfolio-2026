@@ -28,7 +28,7 @@ body {
 
     a.btn-primary {
         background-color: transparent;
-        border: 1px solid var(--rosewood);
+        border: 0.125rem solid var(--rosewood);
         color: var(--rosewood);
     }
 
@@ -68,17 +68,13 @@ body {
     }
 
     /* accessibility page colors */
-    article div {
-        border-bottom: 1px solid var(--rosewood);
-        padding-bottom: 15px;
-    }
 
     section.accessibility-section article {
-        border: 1px solid var(--rosewood);
+        border: 0.125rem solid var(--rosewood);
     }
 
     table {
-        border: 1px solid var(--rosewood);
+        border: 0.125rem solid var(--rosewood);
     }
 
     th {
@@ -87,7 +83,7 @@ body {
     }
 
     tr {
-        border: 1px solid var(--rosewood);
+        border: 0.125rem solid var(--rosewood);
     }
 
 }
@@ -154,7 +150,7 @@ li {
 }
 
 hr {
-    border: 2px solid var(--rosewood);
+    border: 0.125rem solid var(--rosewood);
 }
 
 /* nav and footer bars */
@@ -167,9 +163,9 @@ nav {
 }
 
 div.nav-links {
-    padding: 0px 15px;
+    padding: 0 1.25rem;
     display: flex;
-    gap: 15px;
+    gap: 1.25rem;
     align-items: center;
 }
 
@@ -177,8 +173,8 @@ div.nav-social-icons,
 ul.nav-social-icons {
     display: flex;
     flex-flow: row nowrap;
-    padding: 14px 16px;
-    gap: 15px;
+    padding: 0.875rem 1rem;
+    gap: 1.25rem;
 }
 
 footer {
@@ -191,16 +187,16 @@ footer {
 
 /* layout styles */
 body {
-    margin: 32px 72px;
+    margin: 2rem 4.5rem;
 }
 
 .logo img {
-    max-width: 100px;
+    max-width: 6.25rem;
     max-height: auto;
 }
 
 section {
-    margin: 32px 0px;
+    margin: 2rem 0;
 }
 
 a.btn-primary {
@@ -208,16 +204,16 @@ a.btn-primary {
     font-size: var(--button);
     font-weight: 600;
     text-align: center;
-    padding: 14px 16px;
-    border-radius: 15px;
-    max-width: 350px;
+    padding: 0.875rem 1rem;
+    border-radius: 1.25rem;
+    max-width: 21.875rem;
 }
 
 /* project section */
 div.project-container {
     display: flex;
     flex-flow: row wrap;
-    gap: 32px;
+    gap: 2rem;
     padding: 0;
     margin: 0;
     justify-content: space-around;
@@ -226,34 +222,33 @@ div.project-container {
 div.project-card {
     display: flex;
     flex-flow: column wrap;
-    max-width: 750px;
-    height: 775px;
-    gap: 32px;
-    padding: 20px;
+    max-width: 46.875rem;
+    height: 48.438rem;
+    gap: 2rem;
+    padding: 1.25rem;
     margin: 0;
     overflow: hidden;
     position: relative;
-    border-radius: 15px;
+    border-radius: 1.25rem;
 }
 
 
 div.project-content {
-    gap: 10px;
+    gap: 0.625rem;
     display: flex;
     flex-flow: column nowrap;
-    /* max-width: 500px; */
 }
 
 img.project-img {
     width: 100%;
     height: auto;
-    border-radius: 15px;
+    border-radius: 1.25rem;
 }
 
 a.project-tags {
-    padding: 14px 16px;
-    border-radius: 15px;
-    max-width: 350px;
+    padding: 0.875rem 1rem;
+    border-radius: 1.25rem;
+    max-width: 21.875rem;
     text-align: center;
     font-size: var(--body);
     font-family: var(--font-body);
@@ -264,20 +259,20 @@ a.project-tags {
 button#returnBtn {
     display: none;
     position: fixed;
-    bottom: 80px;
-    right: 30px;
+    bottom: 5rem;
+    right: 1.875rem;
     z-index: 99;
     cursor: pointer;
-    padding: 14px 16px;
+    padding: 0.875rem 1rem;
     border: none;
     outline: none;
-    border-radius: 14px;
+    border-radius: 0.875rem;
     font-family: var(--font-body);
     font-size: var(--small);
 }
 
 #portfolio-banner {
-    max-width: 350px;
+    max-width: 21.875rem;
     height: auto;
     z-index: 99;
     position: relative;
@@ -286,7 +281,7 @@ button#returnBtn {
 /* about page layout styles */
 
 section.card-wrapper {
-    perspective: 3000px;
+    perspective: 187.5rem;
 }
 
 div.card {
@@ -295,7 +290,7 @@ div.card {
     transform-style: preserve-3d;
     transition: transform .8s ease-in-out;
     cursor: pointer;
-    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2), -5px -5px 10px rgba(0, 0, 0, 0.05);
+    box-shadow: 0.313rem 0.313rem 0.625rem rgba(0, 0, 0, 0.2), -0.313rem -0.313rem 0.625rem rgba(0, 0, 0, 0.05);
 }
 
 div.card:hover {
@@ -316,7 +311,7 @@ div.card:hover {
     justify-content: center;
     align-items: center;
     transform: rotateY(180deg);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 1.25rem 2.5rem rgba(0, 0, 0, 0.1);
 }
 
 div.card-subheader {
@@ -324,11 +319,11 @@ div.card-subheader {
     flex-flow: column wrap;
     align-items: center;
     justify-content: center;
-    width: 350px;
+    width: 21.875rem;
 }
 
 div.card-info {
-    max-width: 750px;
+    max-width: 46.875rem;
 }
 
 div.card-front img {
@@ -340,27 +335,31 @@ div.card-front img {
 section.accessibility-section {
     display: flex;
     flex-flow: row nowrap;
-    gap: 32px;
+    gap: 2rem;
 
 }
 
 section.accessibility-section aside {
     display: flex;
     flex-flow: column wrap;
-    gap: 15px;
-    max-width: 500px;
+    gap: 1.25rem;
+    max-width: 31.25rem;
+}
+
+article div{
+    padding: 1.25rem;
 }
 
 section.accessibility-section article {
     display: flex;
     flex-flow: row wrap;
-    gap: 32px;
-    padding: 20px;
+    gap: 2rem;
+    padding: 1.25rem;
     overflow-y: scroll;
-    max-height: 850px;
-    border-radius: 15px;
+    max-height: 53.125rem;
+    border-radius: 1.25rem;
 }
 
 td {
-    padding: 15px;
+    padding: 1.25rem;
 }
