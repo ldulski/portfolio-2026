@@ -357,9 +357,10 @@ section.accessibility-section article {
     gap: 32px;
     padding: 20px;
     overflow-y: scroll;
-    max-height: 750px;
+    max-height: 850px;
+    border-radius: 15px;
 }
 
-td{
+td {
     padding: 15px;
 }
