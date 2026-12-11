@@ -50,8 +50,9 @@ body {
     /* project section colors */
 
     div.project-card {
-        background-color: magenta;
+        background-color: var(--spring-wood-low);
         color: var(--lightmode-text);
+        box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
 
     }
 
@@ -502,6 +503,8 @@ video {
 
 div.grid-child-06 {
     grid-area: 1 / 2 / 6 / 3;
+    padding-left: 2rem;
+    max-width: 31.25rem;
 }
 
 figure {
