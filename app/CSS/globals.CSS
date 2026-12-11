@@ -100,9 +100,9 @@ body {
 
     audio {
         /* Our classical border treatment */
-        border: 1.5px solid var(--rosewood);
+        border: 1.5px solid var(--baby-blue);
         border-radius: 0;
-        background-color: var(--rosewood);
+        background-color: var(--baby-blue);
         /* Smooth colour transitions for dark mode */
         transition: border-color 0.25s ease, background-color 0.25s ease;
     }
@@ -118,26 +118,26 @@ body {
     }
 
     audio::-webkit-media-controls-play-button:hover {
-        background-color: var(--rosewood);
+        background-color: var(--spring-wood);
         filter: none;
     }
 
     audio::-webkit-media-controls-timeline {
-        background-color: var(--spring-wood);
+        background-color: var(--baby-blue);
         accent-color: var(--rosewood);
     }
 
     audio::-webkit-media-controls-volume-slider {
-        background-color: var(--rosewood);
-        accent-color: var(--spring-wood);
+        background-color: var(--spring-wood-low);
+        accent-color: var(--rosewood);
     }
 
     audio::-webkit-media-controls-current-time-display {
-        color: var(--baby-blue);
+        color: var(--rosewood);
     }
 
     audio::-webkit-media-controls-time-remaining-display {
-        color: var(--cherry);
+        color: var(--rosewood);
     }
 
     /* ── Mute button ── */
