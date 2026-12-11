@@ -9,6 +9,7 @@
 }
 
 body {
+    background-image: url(https://shaders.paper.design/paper-texture#colorBack=d4cdab&colorPaper=ffffffa8&colorShadow=b3b3b3&scale=0.9&seed=455&angle=0&roughness=1&roughnessSize=0.5&roughnessRows=0.6&fiber=0.7&fiberSize=1&drops=0.2&folds=0&foldSizeX=0&foldSizeY=0.44&foldOffsetX=0&foldOffsetY=0&wrinkles=0&wrinkleSize=0&crumples=0&crumpleCount=6&fit=contain&clip=false&distortion=0&blending=1);
     background-color: var(--lightmode-bg);
     color: var(--lightmode-text);
 
