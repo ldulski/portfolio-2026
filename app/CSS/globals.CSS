@@ -189,7 +189,6 @@ h6 {
 p {
     font-family: var(--font-body);
     font-size: var(--body);
-    margin: 2rem 0;
 }
 
 .small {
@@ -309,7 +308,7 @@ div.project-container {
 
 div.project-card {
     display: flex;
-    flex-flow: column wrap;
+    flex-flow: row wrap;
     max-width: 46.875rem;
     height: 50rem;
     gap: 2rem;
@@ -466,6 +465,10 @@ section.grid-parent {
 div.project-info-wrapper {
     max-width: 34.375rem;
     max-height: 46.875rem;
+}
+
+div.project-info-wrapper p {
+    margin: 2rem 0;
 }
 
 div.grid-child-01 {
