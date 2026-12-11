@@ -215,7 +215,7 @@ a.btn-primary {
     margin-top: 1.25rem;
     padding: 0.875rem 1rem;
     border-radius: 1.25rem;
-    max-width: 21.875rem;
+    min-width: 21.875rem;
 }
 
 /* project section */
