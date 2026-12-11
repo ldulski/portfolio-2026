@@ -71,7 +71,10 @@ body {
     article div{
         border-bottom: 1px solid var(--rosewood);
         padding-bottom: 15px;
-}
+    }
+    section.accessibility-section article{
+        border: 1px solid var(--rosewood);
+    }
 
 }
 
@@ -128,6 +131,12 @@ li a {
 
 li {
     list-style-type: none;
+}
+
+.subheader{
+    font-family: var(--font-body);
+    font-size: var(--subheader);
+    font-weight: 600;
 }
 
 hr {
@@ -324,11 +333,14 @@ section.accessibility-section aside{
     display: flex;
     flex-flow: column wrap;
     gap: 15px;
-    max-width: 350px;
+    max-width: 450px;
 }
 
 section.accessibility-section article{
     display: flex;
     flex-flow: column wrap;
     gap: 32px;
+    padding: 20px;
+    overflow-y: scroll;
+    max-height: 750px;
 }
