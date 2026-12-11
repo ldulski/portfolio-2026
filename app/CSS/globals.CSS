@@ -95,7 +95,8 @@ body {
     }
 
     /* individual project pages */
-    .image-gallery-wrapper {
+
+    div.project-image-gallery {
         border-left: 0.125rem solid var(--rosewood);
     }
 
@@ -187,7 +188,7 @@ h6 {
 p {
     font-family: var(--font-body);
     font-size: var(--body);
-    margin-top: 1.25rem;
+    margin: 2rem 0;
 }
 
 .small {
@@ -492,8 +493,7 @@ div.grid-child-05 {
     padding-top: 2rem;
 }
 
-div.grid-child-04 img,
-div.grid-child-06 img {
+div.grid-child-04 img {
     width: 100%;
     height: auto;
 }
@@ -518,7 +518,15 @@ div.project-image-gallery {
     display: flex;
     flex-flow: row wrap;
     gap: 2rem;
+    padding-left: 2rem;
     overflow-y: scroll;
+    min-width: 46.875rem;
+    max-height: 43.75rem;
+}
+
+div.project-image-gallery img {
+    max-width: 50%;
+    height: auto;
 }
 
 
