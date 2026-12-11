@@ -83,7 +83,8 @@ body {
         border: 0.125rem solid var(--rosewood);
     }
 
-    tr, td {
+    tr,
+    td {
         border: 0.125rem solid var(--rosewood);
     }
 
@@ -347,7 +348,7 @@ section.accessibility-section aside {
     max-width: 31.25rem;
 }
 
-article div{
+article div {
     padding: 1.25rem;
 }
 
@@ -363,4 +364,45 @@ section.accessibility-section article {
 
 td {
     padding: 1.25rem;
+}
+
+/* project page styles */
+section.grid-parent {
+    display: grid;
+    grid-template-columns: 3fr repeat(2, 1fr);
+    grid-template-rows: 1fr 2fr 6fr 2fr;
+    grid-column-gap: 16px;
+    grid-row-gap: 16px;
+}
+
+div.grid-child-01 {
+    grid-area: 1 / 1 / 2 / 2;
+}
+
+div.grid-child-02 {
+    grid-area: 2 / 1 / 3 / 2;
+}
+
+div.grid-child-03 {
+    grid-area: 3 / 1 / 4 / 2;
+}
+
+div.grid-child-04 {
+    grid-area: 4 / 1 / 5 / 2;
+}
+
+div.grid-child-05 {
+    grid-area: 1 / 2 / 5 / 3;
+}
+
+div.grid-child-06 {
+    grid-area: 1 / 3 / 5 / 4;
+}
+
+div.grid-child-05,
+div.grid-child-06 {
+    border-left: 0.125rem solid var(--rosewood);
+    padding: 1rem;
+    overflow-y: scroll;
+    max-height: 53.125rem;
 }
