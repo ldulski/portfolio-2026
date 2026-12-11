@@ -128,7 +128,7 @@ h6 {
 p {
     font-family: var(--font-body);
     font-size: var(--body);
-    margin: 0.625rem 0rem;
+    margin-top: 0.625rem;
 }
 
 .small {
@@ -381,9 +381,11 @@ section.grid-parent {
     grid-column-gap: 16px;
     grid-row-gap: 16px;
 }
-div.project-info-wrapper{
+
+div.project-info-wrapper {
     max-width: 34.375rem;
 }
+
 div.grid-child-01 {
     grid-area: 1 / 1 / 2 / 2;
 
@@ -401,7 +403,7 @@ div.grid-child-04 {
     grid-area: 4 / 1 / 5 / 2;
 }
 
-div.grid-child-04 img{
+div.grid-child-04 img {
     width: 100%;
     height: auto;
 }
