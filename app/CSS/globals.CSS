@@ -313,7 +313,7 @@ section.accessibility-section{
     flex-flow: row nowrap;
 
 }
-section.accessibility-section aside{
+section.accessibility-section > aside{
     display: flex;
     flex-flow: column wrap;
     gap: 15px;
