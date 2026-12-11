@@ -504,6 +504,10 @@ div.grid-child-06 {
     grid-area: 1 / 2 / 6 / 3;
 }
 
+figure {
+    margin: 2rem 0;
+}
+
 
 /*  NATIVE AUDIO PLAYER  */
 
