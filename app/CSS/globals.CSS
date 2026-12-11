@@ -149,6 +149,7 @@ li a {
 
 li {
     list-style-type: none;
+    gap: 1.25rem;
 }
 
 .subheader {
@@ -389,33 +390,42 @@ div.project-info-wrapper {
 
 div.grid-child-01 {
     grid-area: 1 / 1 / 2 / 2;
+    padding: 2rem 0rem;
 
 }
 
 div.grid-child-02 {
     grid-area: 2 / 1 / 3 / 2;
+    padding: 2rem 0rem;
 }
 
 div.grid-child-03 {
     grid-area: 3 / 1 / 4 / 2;
+    padding: 2rem 0rem;
 }
 
 div.grid-child-04 {
     grid-area: 4 / 1 / 5 / 2;
+    padding: 2rem 0rem;
 }
 
-div.grid-child-04 img {
+div.grid-child-04 img,
+div.grid-child-05 img,
+div.grid-child-06 img {
     width: 100%;
     height: auto;
 }
 
 div.grid-child-05 {
     grid-area: 1 / 2 / 5 / 3;
+    padding: 2rem 0rem;
 }
 
 div.grid-child-06 {
     grid-area: 1 / 3 / 5 / 4;
+    padding: 2rem 0rem;
 }
+
 
 .image-gallery-wrapper {
     border-left: 0.125rem solid var(--rosewood);
