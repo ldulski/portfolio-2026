@@ -53,12 +53,12 @@ body {
     div.project-card {
         background-color: var(--spring-wood-low);
         color: var(--lightmode-text);
+        border: 0.125rem solid var(--rosewood);
         box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
-
     }
 
     div.project-card:hover {
-        background-color: var(--olive-green);
+        background-color: var(--baby-blue);
         color: var(--lightmode-text);
 
     }
