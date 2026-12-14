@@ -8,6 +8,10 @@
     font-family: var(--font-body);
 }
 
+html {
+    cursor: url(../images/hand-pointing.png);
+}
+
 body {
     background-color: var(--lightmode-bg);
     color: var(--lightmode-text);
@@ -344,9 +348,12 @@ a.btn-primary {
 section.hero {
     display: flex;
     flex-flow: row nowrap;
-    max-height: 28.125rem;
+    max-height: 21.875rem;
 }
 
+section.hero article{
+padding: 2rem;
+}
 aside#ladybug-border {
     max-width: 100%;
     height: auto;
