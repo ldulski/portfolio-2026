@@ -119,8 +119,8 @@ body {
     }
 
     /* individual project pages */
-    div.flex-child-01{
-        border: 0.125rem solid var(--rosewood);
+    div.flex-child-01 {
+        border-bottom: 0.125rem solid var(--rosewood);
     }
 
     audio {
@@ -536,7 +536,7 @@ td {
 /* project page styles */
 section.flex-parent {
     display: flex;
-    flex-flow: column wrap;
+    flex-flow: row wrap;
     gap: 2rem;
 }
 
@@ -545,17 +545,20 @@ div.flex-child-01 {
     flex-flow: row nowrap;
     gap: 2rem;
     justify-content: space-around;
+    padding-bottom: 2rem;
 }
-div.project-info{
+
+div.project-info {
     min-width: 550px;
 }
+
 div.flex-child-02 {
-    max-width: 34.375rem;
+    max-width: 28.125rem;
     height: auto;
 }
 
 div.flex-child-03 {
-    max-width: 34.375rem;
+    max-width: 28.125rem;
     height: auto;
 }
 
@@ -564,9 +567,7 @@ div.flex-child-03 img {
     height: auto;
 }
 
-div.flex-child-04
-
-div.project-info-wrapper {
+div.flex-child-04 div.project-info-wrapper {
     display: flex;
     flex-flow: column wrap;
 }
