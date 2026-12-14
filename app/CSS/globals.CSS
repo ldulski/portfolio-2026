@@ -119,10 +119,9 @@ body {
     }
 
     /* individual project pages */
-
-    /* div.project-image-gallery {
-        border-left: 0.125rem solid var(--rosewood);
-    } */
+    div.flex-child-01{
+        border: 0.125rem solid var(--rosewood);
+    }
 
     audio {
         /* Our classical border treatment */
