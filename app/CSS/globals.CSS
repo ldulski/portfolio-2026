@@ -393,6 +393,10 @@ div.project-content {
     flex-flow: column nowrap;
 }
 
+div.project-content p{
+    max-width: 21.875rem;
+}
+
 img.project-img {
     width: 100%;
     height: auto;
