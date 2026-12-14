@@ -588,12 +588,6 @@ div.flex-child-04 div.project-info-wrapper {
     flex-flow: column wrap;
 }
 
-div.project-image-gallery img {
-    max-width: 100%;
-    height: auto;
-}
-
-
 div.flex-child-05 {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
@@ -603,6 +597,10 @@ div.flex-child-05 {
 
 }
 
+div.flex-child-05 img {
+    max-width: 100%;
+    height: auto;
+}
 
 video {
     margin-top: 2rem;
