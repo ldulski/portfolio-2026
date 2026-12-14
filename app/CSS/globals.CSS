@@ -119,7 +119,8 @@ body {
     }
 
     /* individual project pages */
-    div.flex-child-01 {
+    div.flex-child-01,
+    div.flex-child-04 {
         border-bottom: 0.125rem solid var(--rosewood);
     }
 
