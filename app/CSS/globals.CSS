@@ -564,16 +564,16 @@ div.project-info {
 }
 
 div.project-info p {
-    margin-bottom: 1rem;
+    margin-bottom: 0.875rem;
 }
 
 div.flex-child-02 {
-    max-width: 21.875rem;
+    min-width: 28.125rem;
     height: auto;
 }
 
 div.flex-child-03 {
-    max-width: 21.875rem;
+    min-width: 28.125rem;
     height: auto;
 }
 
