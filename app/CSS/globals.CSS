@@ -41,11 +41,11 @@ body {
 
     div.toggle {
         background-color: var(--olive-green);
-        border: 2px solid var(--spring-wood-low);
+        border: 2px solid var(--spring-wood);
     }
 
     div.toggle::before {
-        background-color: var(--olive-green);
+        background-color: var(--rosewood);
     }
 
     div.toggle.active::before {
@@ -361,7 +361,7 @@ div.project-card {
     overflow: hidden;
     position: relative;
     border-radius: 1.25rem;
-    filter: sepia(100%);
+    filter: sepia(50%);
 }
 
 
