@@ -19,11 +19,11 @@ body {
     }
 
     a:hover {
-        color: var(--olive-green);
+        color: var(--rosewood);
 
     }
 
-    .link-inverted {
+    a.link-inverted {
         color: var(--spring-wood);
     }
 
@@ -41,7 +41,7 @@ body {
 
     div.toggle {
         background-color: var(--olive-green);
-        border: 2px solid var(--olive-green);
+        border: 2px solid var(--spring-wood-low);
     }
 
     div.toggle::before {
