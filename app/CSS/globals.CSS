@@ -241,10 +241,10 @@ p.subheader {
     font-weight: 600;
 }
 
-figcaption {
+p.caption {
     font-family: var(--font-body);
-    font-size: var(--body);
-    margin-top: 1.25rem;
+    font-size: var(--small);
+    margin-top: 1rem;
 }
 
 /* ── Current time display ── */
@@ -596,8 +596,8 @@ div.project-image-gallery img {
 
 div.flex-child-05 {
     display: grid;
-    grid-template-columns: fit-content repeat(3, 1fr);
-    grid-template-rows: fit-content repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
     column-gap: 1rem;
     row-gap: 1rem;
 
