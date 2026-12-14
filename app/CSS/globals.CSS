@@ -120,9 +120,9 @@ body {
 
     /* individual project pages */
 
-    div.project-image-gallery {
+    /* div.project-image-gallery {
         border-left: 0.125rem solid var(--rosewood);
-    }
+    } */
 
     audio {
         /* Our classical border treatment */
@@ -537,6 +537,12 @@ td {
 /* project page styles */
 section.flex-parent {
     display: flex;
+    flex-flow: column wrap;
+}
+
+div.flex-child-01 {
+    display: flex;
+    flex-flow: row nowrap;
 }
 
 div.project-info-wrapper {
