@@ -587,7 +587,7 @@ div.flex-child-04 div.project-info-wrapper {
     flex-flow: column wrap;
 }
 
-div.flex-child-05{
+div.flex-child-05, div.flex-child-06{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(3, 1fr);
