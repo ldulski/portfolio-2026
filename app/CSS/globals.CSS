@@ -40,17 +40,17 @@ body {
     }
 
     div.toggle {
-        background-color: var(--olive-green);
-        border: 2px solid var(--spring-wood);
+        background-color: var(--rosewood);
+        border: 2px solid var(--rosewood);
     }
 
     div.toggle::before {
-        background-color: var(--rosewood);
+        background-color: var(--spring-wood);
     }
 
     div.toggle.active::before {
-        background-color: var(--rosewood);
-        color: var(--spring-wood);
+        background-color: var(--spring-wood);
+        color: var(--rosewood);
     }
 
     button#returnBtn {
@@ -341,6 +341,17 @@ a.btn-primary {
 }
 
 /* project section */
+section.hero {
+    display: flex;
+    flex-flow: row nowrap;
+    max-height: 28.125rem;
+}
+
+aside#ladybug-border {
+    max-width: 100%;
+    height: auto;
+}
+
 div.project-container {
     display: flex;
     flex-flow: row wrap;
@@ -379,7 +390,7 @@ img.project-img {
 
 div.project-card:hover {
     filter: none;
-    transition-timing-function: ease-in-out;
+    transition-timing-function: 450ms ease-in-out;
 }
 
 a.project-tags {
