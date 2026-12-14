@@ -353,6 +353,10 @@ section.hero {
 
 section.hero article {
     padding: 1rem;
+    position: relative;
+    z-index: 99;
+    right: 225px;
+    top: 35px;
 }
 
 section.hero aside {
