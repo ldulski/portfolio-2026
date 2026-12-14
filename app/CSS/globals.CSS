@@ -538,6 +538,7 @@ td {
 section.flex-parent {
     display: flex;
     flex-flow: column wrap;
+    gap: 2rem;
 }
 
 div.flex-child-01 {
@@ -545,9 +546,26 @@ div.flex-child-01 {
     flex-flow: row nowrap;
 }
 
-div.project-info-wrapper {
+div.flex-child-02 {
     max-width: 34.375rem;
-    max-height: 46.875rem;
+    height: auto;
+}
+
+div.flex-child-03 {
+    max-width: 34.375rem;
+    height: auto;
+}
+
+div.flex-child-03 img {
+    max-width: 100%;
+    height: auto;
+}
+
+div.flex-child-04
+
+div.project-info-wrapper {
+    display: flex;
+    flex-flow: column wrap;
 }
 
 
@@ -561,11 +579,11 @@ figure {
     margin: 1rem 0;
 }
 
-div.project-image-gallery {
+/* div.project-image-gallery {
     display: flex;
     flex-flow: row wrap;
     padding-left: 2rem;
-}
+} */
 
 div.project-image-gallery img {
     max-width: 100%;
