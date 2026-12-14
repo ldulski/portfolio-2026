@@ -330,6 +330,12 @@ img.project-img {
     width: 100%;
     height: auto;
     border-radius: 1.25rem;
+    filter: sepia(100%);
+}
+
+img.project-img:hover{
+    filter: none;
+    transition-timing-function: ease-in-out;
 }
 
 a.project-tags {
