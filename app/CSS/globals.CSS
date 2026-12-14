@@ -236,10 +236,10 @@ li {
     margin-top: 1.25rem;
 }
 
-.subheader {
+p.subheader {
     font-family: var(--font-body);
     font-size: var(--subheader);
-    font-weight: 700;
+    font-weight: 600;
 }
 
 figcaption {
