@@ -543,6 +543,7 @@ section.flex-parent {
 div.project-info-wrapper {
     display: flex;
     flex-flow: row wrap;
+    gap: 2rem;
 }
 
 div.flex-child-01 {
@@ -554,6 +555,10 @@ div.flex-child-01 {
     min-width: 67.5rem;
 }
 
+p.project-description {
+    margin-bottom: 2rem;
+}
+
 div.project-info {
     min-width: 550px;
 }
@@ -563,12 +568,12 @@ div.project-info p {
 }
 
 div.flex-child-02 {
-    max-width: 28.125rem;
+    max-width: 21.875rem;
     height: auto;
 }
 
 div.flex-child-03 {
-    max-width: 28.125rem;
+    max-width: 21.875rem;
     height: auto;
 }
 
