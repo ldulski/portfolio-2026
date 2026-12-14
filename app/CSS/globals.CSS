@@ -9,7 +9,7 @@
 }
 
 html, body {
-    cursor: url(../images/hand-pointing.png);
+    cursor: url(../images/hand-pointing.png), auto;
 }
 
 body {
@@ -23,7 +23,7 @@ body {
     }
 
     a:hover {
-        color: var(--cherry);
+        color: var(--baby-blue);
 
     }
 
