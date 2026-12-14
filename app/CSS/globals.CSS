@@ -542,6 +542,7 @@ section.flex-parent {
 
 div.project-info-wrapper {
     display: flex;
+    flex-flow: row wrap;
 }
 
 div.flex-child-01 {
