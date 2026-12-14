@@ -33,6 +33,12 @@ body {
         color: var(--rosewood);
     }
 
+    a.btn-primary:hover {
+        background-color: var(--rosewood);
+        border: 0.125rem solid var(--rosewood);
+        color: var(--spring-wood);
+    }
+
     button#returnBtn {
         background-color: var(--olive-green);
         color: var(--spring-wood);
@@ -317,6 +323,7 @@ div.project-card {
     overflow: hidden;
     position: relative;
     border-radius: 1.25rem;
+    filter: sepia(100%);
 }
 
 
@@ -330,10 +337,9 @@ img.project-img {
     width: 100%;
     height: auto;
     border-radius: 1.25rem;
-    filter: sepia(100%);
 }
 
-img.project-img:hover{
+div.project-card:hover {
     filter: none;
     transition-timing-function: ease-in-out;
 }
