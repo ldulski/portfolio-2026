@@ -548,9 +548,9 @@ div.project-info-wrapper {
     max-height: 46.875rem;
 }
 
-div.project-info-wrapper p {
+/* div.project-info-wrapper p {
     margin: 2rem 0;
-}
+} */
 
 div.grid-child-01 {
     grid-area: 1 / 1 / 3 / 2;
@@ -594,15 +594,16 @@ figure {
     margin: 1rem 0;
 }
 
-div.project-image-gallery {
+/* div.project-image-gallery {
     display: flex;
     flex-flow: row wrap;
     gap: 2rem;
     padding-left: 2rem;
+} */
+
     /* overflow-y: scroll;
     min-width: 46.875rem;
     max-height: 67.5rem; */
-}
 
 div.project-image-gallery img {
     max-width: 100%;
