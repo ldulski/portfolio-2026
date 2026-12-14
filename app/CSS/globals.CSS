@@ -569,12 +569,12 @@ div.project-info p {
 }
 
 div.flex-child-02 {
-    max-width: 37.5rem;
+    max-width: 28.125rem;
     height: auto;
 }
 
 div.flex-child-03 {
-    max-width: 37.5rem;
+    max-width: 68.75rem;
     height: auto;
 }
 
@@ -588,20 +588,13 @@ div.flex-child-04 div.project-info-wrapper {
     flex-flow: column wrap;
 }
 
-/* div.project-image-gallery {
-    display: flex;
-    flex-flow: row wrap;
-    padding-left: 2rem;
-} */
-
 div.project-image-gallery img {
     max-width: 100%;
     height: auto;
 }
 
 
-div.flex-child-05,
-div.flex-child-06 {
+div.flex-child-05{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(2, 1fr);
