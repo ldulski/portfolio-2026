@@ -8,7 +8,7 @@
     font-family: var(--font-body);
 }
 
-html {
+html, body {
     cursor: url(../images/hand-pointing.png);
 }
 
@@ -23,7 +23,7 @@ body {
     }
 
     a:hover {
-        color: var(--rosewood);
+        color: var(--cherry);
 
     }
 
@@ -355,7 +355,7 @@ section.hero article {
 }
 
 section.hero aside {
-    max-height: 21.875rem;
+    height: 21.875rem;
 }
 
 img#ladybug-border {
