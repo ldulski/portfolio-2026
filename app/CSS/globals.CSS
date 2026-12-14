@@ -568,12 +568,12 @@ div.project-info p {
 }
 
 div.flex-child-02 {
-    min-width: 28.125rem;
+    max-width: 28.125rem;
     height: auto;
 }
 
 div.flex-child-03 {
-    min-width: 28.125rem;
+    max-width: 28.125rem;
     height: auto;
 }
 
