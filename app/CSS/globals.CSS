@@ -428,7 +428,6 @@ a.project-tags {
 /* additional elements */
 
 button#returnBtn {
-    display: none;
     position: fixed;
     bottom: 5rem;
     right: 1.875rem;
