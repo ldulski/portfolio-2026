@@ -551,6 +551,7 @@ div.flex-child-01 {
     gap: 2rem;
     justify-content: space-around;
     padding-bottom: 2rem;
+    min-width: 67.5rem;
 }
 
 div.project-info {
