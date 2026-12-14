@@ -17,14 +17,13 @@ body {
     background-color: var(--lightmode-bg);
     color: var(--lightmode-text);
 
-
     /* global color stylings */
     a {
         color: var(--lightmode-text);
     }
 
     a:hover {
-        color: var(--baby-blue);
+        color: var(--cherry);
 
     }
 
@@ -83,7 +82,7 @@ body {
     }
 
     div.project-card:hover {
-        background-color: var(--baby-blue);
+        background-color: var(--spring-wood);
         color: var(--lightmode-text);
 
     }
@@ -388,7 +387,7 @@ div.project-card {
     overflow: hidden;
     position: relative;
     border-radius: 1.25rem;
-    filter: sepia(50%);
+    filter: sepia(75%);
 }
 
 
@@ -399,7 +398,7 @@ div.project-content {
 }
 
 div.project-content p {
-    max-width: 21.875rem;
+    max-width: 28.125rem;
 }
 
 img.project-img {
