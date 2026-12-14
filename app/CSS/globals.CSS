@@ -39,6 +39,20 @@ body {
         color: var(--spring-wood);
     }
 
+    div.toggle {
+        background-color: var(--olive-green);
+        border: 2px solid var(--olive-green);
+    }
+
+    div.toggle::before {
+        background-color: var(--olive-green);
+    }
+
+    div.toggle.active::before {
+        background-color: var(--rosewood);
+        color: var(--spring-wood);
+    }
+
     button#returnBtn {
         background-color: var(--olive-green);
         color: var(--spring-wood);
@@ -269,33 +283,28 @@ ul.nav-social-icons {
     gap: 1.25rem;
 }
 
-.toggle {
-  height: 25px;
-  width: 50px;
-  background-color: var(--olive-green);
-  border: 2px solid var(--olive-green);
-  position: relative;
-  border-radius: 100px;
-  cursor: pointer;
+div.toggle {
+    height: 25px;
+    width: 50px;
+    position: relative;
+    border-radius: 100px;
+    cursor: pointer;
 }
 
-.toggle::before {
-  content: "";
-  position: absolute;
-  height: 20px;
-  width: 20px;
-  background-color: var(--olive-green);
-  border-radius: 50%;
-  top: 50%;
-  left: 2px;
-  transform: translateY(-50%);
-  transition: all 0.3s ease-in-out;
+div.toggle::before {
+    content: "";
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    top: 50%;
+    left: 2px;
+    transform: translateY(-50%);
+    transition: all 0.3s ease-in-out;
 }
 
-.toggle.active::before {
-  background-color: var(--rosewood);
-  color: var(--spring-wood);
-  left: calc(100% - 22px);
+div.toggle.active::before {
+    left: calc(100% - 22px);
 }
 
 footer {
