@@ -348,13 +348,17 @@ a.btn-primary {
 section.hero {
     display: flex;
     flex-flow: row nowrap;
-    max-height: 15.625rem;
 }
 
-section.hero article{
-padding: 2rem;
+section.hero article {
+    padding: 2rem;
 }
-section.hero aside img#ladybug-border {
+
+section.hero aside {
+    max-height: 21.875rem;
+}
+
+img#ladybug-border {
     max-width: 100%;
     height: auto;
 }

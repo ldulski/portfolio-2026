@@ -1,5 +1,17 @@
 console.log('Hello All!');
 
+//light mode + dark mode toggle
+const body = document.querySelector("body");
+toggle = document.querySelectorAll(".toggle");
+
+//setting what color mode it's in
+let getMode = localStorage.getItem("mode");
+console.log(getMode);
+if (getMode && getMode === "dark") {
+  body.classList.toggle("dark");
+  toggle.forEach(t => t.classList.toggle("active"));
+};
+
 //toggling light vs dark mode
 toggle.forEach(t => {
   t.addEventListener("click", () => {
@@ -14,11 +26,6 @@ toggle.forEach(t => {
 
 // activating toggle on click
 toggle.forEach(t => t.addEventListener("click", () => toggle.forEach(t => t.classList.toggle("active"))));
-
-//hamburger-menu trigger
-const hamburger = document.querySelector('.nav-hamburger');
-const menu = document.querySelector('.mobile-menu');
-const closeMenu = document.querySelector('.close-menu');
 
 //return to top button
 let mybutton = document.getElementById("myBtn");
