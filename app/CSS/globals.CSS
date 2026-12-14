@@ -587,6 +587,14 @@ div.flex-child-04 div.project-info-wrapper {
     flex-flow: column wrap;
 }
 
+div.flex-child-05{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-column-gap: 15px;
+    grid-row-gap: 15px;
+}
+
 
 video {
     margin-top: 2rem;
