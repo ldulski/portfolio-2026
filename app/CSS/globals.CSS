@@ -545,10 +545,10 @@ div.flex-child-01 {
     display: flex;
     flex-flow: row nowrap;
     gap: 2rem;
-    justify-content: space-evenly;
+    justify-content: space-around;
 }
-div.flex-child-01 div{
-    max-width: 550px;
+div.project-info{
+    min-width: 550px;
 }
 div.flex-child-02 {
     max-width: 34.375rem;
