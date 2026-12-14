@@ -348,6 +348,7 @@ a.btn-primary {
 section.hero {
     display: flex;
     flex-flow: row nowrap;
+    align-items: center;
 }
 
 section.hero article {
