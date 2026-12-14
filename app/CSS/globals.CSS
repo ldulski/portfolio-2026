@@ -538,6 +538,7 @@ section.flex-parent {
     display: flex;
     flex-flow: column wrap;
     gap: 2rem;
+    justify-content: space-around;
 }
 
 div.project-info-wrapper {
