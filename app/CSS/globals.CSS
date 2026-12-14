@@ -8,7 +8,8 @@
     font-family: var(--font-body);
 }
 
-html, body {
+html,
+body {
     cursor: url(../images/hand-pointing.png), auto;
 }
 
@@ -351,16 +352,20 @@ section.hero {
 }
 
 section.hero article {
-    padding: 2rem;
+    padding: 1rem;
 }
 
 section.hero aside {
-    height: 21.875rem;
+    max-width: 350px;
+    position: relative;
+    z-index: 99;
 }
 
 img#ladybug-border {
     max-width: 100%;
     height: auto;
+    /* position: relative;
+    z-index: 99; */
 }
 
 div.project-container {
@@ -393,7 +398,7 @@ div.project-content {
     flex-flow: column nowrap;
 }
 
-div.project-content p{
+div.project-content p {
     max-width: 21.875rem;
 }
 
