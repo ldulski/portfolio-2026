@@ -536,8 +536,12 @@ td {
 /* project page styles */
 section.flex-parent {
     display: flex;
-    flex-flow: row wrap;
+    flex-flow: column wrap;
     gap: 2rem;
+}
+
+div.project-info-wrapper {
+    display: flex;
 }
 
 div.flex-child-01 {
@@ -550,6 +554,10 @@ div.flex-child-01 {
 
 div.project-info {
     min-width: 550px;
+}
+
+div.project-info p {
+    margin-bottom: 1rem;
 }
 
 div.flex-child-02 {
