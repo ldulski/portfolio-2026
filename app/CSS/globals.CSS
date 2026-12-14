@@ -270,6 +270,7 @@ nav {
     align-items: center;
     justify-content: space-between;
     overflow: hidden;
+    font-weight: 600;
 }
 
 div.nav-links {
@@ -361,15 +362,13 @@ section.hero article {
 
 section.hero aside {
     max-width: 350px;
-    position: relative;
-    z-index: 99;
+    /* position: relative;
+    z-index: 99; */
 }
 
 img#ladybug-border {
     max-width: 100%;
     height: auto;
-    /* position: relative;
-    z-index: 99; */
 }
 
 div.project-container {
@@ -392,7 +391,7 @@ div.project-card {
     overflow: hidden;
     position: relative;
     border-radius: 1.25rem;
-    filter: sepia(75%);
+    filter: sepia(50%);
 }
 
 
@@ -403,7 +402,7 @@ div.project-content {
 }
 
 div.project-content p {
-    max-width: 28.125rem;
+    max-width: 31.25rem;
 }
 
 img.project-img {
