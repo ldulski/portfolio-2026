@@ -256,6 +256,7 @@ p.subheader-small {
     font-size: var(--caption);
     font-weight: 600;
     text-transform: uppercase;
+    letter-spacing: 0.2em;
 }
 
 p.caption {
@@ -403,18 +404,6 @@ div.slides {
     display: none;
 }
 
-div.project-card {
-    display: flex;
-    flex-flow: row wrap;
-    /* max-width: 40.625rem;
-    height: 43.75rem; */
-    gap: 2rem;
-    padding: 1.25rem;
-    margin: 0;
-    overflow: hidden;
-    position: relative;
-    border-radius: 1.25rem;
-}
 
 a.prev,
 a.next {
