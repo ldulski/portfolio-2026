@@ -378,14 +378,14 @@ div.project-container {
     gap: 2rem;
     padding: 0;
     margin: 0;
-    justify-content: space-around;
+    justify-content: space-between;
 }
 
 div.project-card {
     display: flex;
     flex-flow: row wrap;
-    max-width: 46.875rem;
-    height: 50rem;
+    max-width: 34.375rem;
+    height: 43.75rem;
     gap: 2rem;
     padding: 1.25rem;
     margin: 0;
@@ -437,7 +437,7 @@ button#returnBtn {
     padding: 0.875rem 1rem;
     border: none;
     outline: none;
-    border-radius: 0.875rem;
+    border-radius: 2rem;
     font-family: var(--font-body);
     font-size: var(--small);
 }
