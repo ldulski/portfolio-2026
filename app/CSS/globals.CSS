@@ -418,8 +418,6 @@ div.slides {
 div.project-card {
     display: flex;
     flex-flow: row wrap;
-    /* max-width: 40.625rem;
-    height: 43.75rem; */
     gap: 2rem;
     padding: 1.25rem;
     margin: 0;
