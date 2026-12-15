@@ -245,10 +245,17 @@ li {
     margin-top: 1.25rem;
 }
 
-p.subheader {
+p.subheader-large {
     font-family: var(--font-body);
     font-size: var(--subheader);
     font-weight: 600;
+}
+
+p.subheader-small {
+    font-family: var(--font-body);
+    font-size: var(--caption);
+    font-weight: 600;
+    text-transform: uppercase;
 }
 
 p.caption {
