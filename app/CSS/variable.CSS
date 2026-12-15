@@ -20,12 +20,12 @@
     --cherry: #C52233;
     --olive-green: #9EBC63;
     --baby-blue: #c9e3f8;
-    --gradient: linear-gradient(180deg, rgba(244, 239, 230, 1) 0%, rgba(79, 2, 8, 1) 100%);
 
     /* light mode colors */
     --lightmode-bg: var(--gradient);
     --lightmode-text: var(--jet-black);
     --lightmode-accent: var(--cherry);
+    --lightmode-gradient: linear-gradient(180deg, rgba(244, 239, 230, 1) 0%, rgba(79, 2, 8, 1) 100%);
 
     /* dark mode colors */
 
