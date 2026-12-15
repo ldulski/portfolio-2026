@@ -69,6 +69,11 @@ body {
 
     /* nav + footer colors */
 
+    footer{
+        background-color: var(--lightmode-bg);
+        box-shadow: inset 0px 8px 6px -6px rgba(99, 99, 99, 0.2);
+    }
+
     /* project section colors */
 
     div.project-card {
@@ -322,7 +327,7 @@ body {
     margin: 2rem 4.5rem;
     background-image: url(../images/noise-bg.png);
     background-repeat: repeat-y;
-    background-blend-mode: overlay;
+    background-blend-mode: soft-light;
 }
 
 .logo img {
