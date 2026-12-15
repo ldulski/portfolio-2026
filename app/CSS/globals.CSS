@@ -236,7 +236,7 @@ a {
     text-decoration: none;
 }
 
-div.nav-links{
+div.nav-links a {
     font-size: var(--nav);
     font-weight: 600;
 }
@@ -403,19 +403,19 @@ img#ladybug-border {
 
 
 div.project-container {
-    max-width: 75rem;
+    max-width: 84.375rem;
     position: relative;
     margin: auto;
     display: flex;
     flex-flow: row wrap;
-    align-items: center;
+    justify-content: center;
 }
 
 div.slides {
     display: none;
 }
 
-div.project-card{
+div.project-card {
     display: flex;
     flex-flow: row wrap;
     /* max-width: 40.625rem;
@@ -428,6 +428,11 @@ div.project-card{
     border-radius: 1.25rem;
 }
 
+div.project-content {
+    gap: 0.625rem;
+    display: flex;
+    flex-flow: column nowrap;
+}
 
 a.prev,
 a.next {
