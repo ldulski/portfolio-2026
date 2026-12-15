@@ -14,6 +14,11 @@ body {
     color: var(--lightmode-text);
 
     /* global color stylings */
+
+    section{
+        background-color: var(--lightmode-gradient);
+        color: var(--lightmode-text);
+    }
     a {
         color: var(--lightmode-text);
     }
@@ -330,9 +335,6 @@ footer {
 
 
 /* additional layout styles */
-/* body {
-    margin: 2rem 4.5rem;
-} */
 
 .logo img {
     max-width: 6.25rem;
