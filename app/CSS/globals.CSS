@@ -392,7 +392,88 @@ img#ladybug-border {
 }
 
 
+
 div.project-container {
+    max-width: 62.5rem;
+    position: relative;
+    margin: auto;
+}
+
+div.slides {
+    display: none;
+}
+
+div.project-card {
+    display: flex;
+    flex-flow: row wrap;
+    /* max-width: 40.625rem;
+    height: 43.75rem; */
+    gap: 2rem;
+    padding: 1.25rem;
+    margin: 0;
+    overflow: hidden;
+    position: relative;
+    border-radius: 1.25rem;
+}
+
+a.prev,
+a.next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    margin-top: -22px;
+    padding: 16px;
+    transition: 0.6s ease;
+    user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover,
+.next:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+span.dot {
+    text-align: center;
+    cursor: pointer;
+    height: 15px;
+    width: 15px;
+    margin: 0 2px;
+    background-color: var(--spring-wood-low);
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+}
+
+.active,
+.dot:hover {
+    background-color: var(--olive-green);
+}
+
+/* Fading animation */
+.fade {
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+
+@keyframes fade {
+    from {
+        opacity: .4
+    }
+
+    to {
+        opacity: 1
+    }
+}
+
+/* div.project-container {
     display: flex;
     flex-flow: row wrap;
     gap: 2rem;
@@ -424,7 +505,7 @@ div.project-content {
 
 div.project-content p {
     max-width: 31.25rem;
-}
+} */
 
 img.project-img {
     width: 100%;
@@ -432,10 +513,10 @@ img.project-img {
     border-radius: 1.25rem;
 }
 
-div.project-card:hover {
+/* div.project-card:hover {
     filter: none;
     transition-timing-function: 450ms ease-in-out;
-}
+} */
 
 a.project-tags {
     padding: 0.875rem 1rem;
@@ -462,7 +543,8 @@ button#returnBtn {
     font-size: var(--small);
 }
 
-#portfolio-banner {
+img#portfolio-banner {
+    margin: 0 4.5rem;
     max-width: 21.875rem;
     height: auto;
     z-index: 99;
