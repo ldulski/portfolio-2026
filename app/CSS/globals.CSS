@@ -14,11 +14,6 @@ body {
     color: var(--lightmode-text);
 
     /* global color stylings */
-
-    section{
-        background-color: var(--lightmode-gradient);
-        color: var(--lightmode-text);
-    }
     a {
         color: var(--lightmode-text);
     }
