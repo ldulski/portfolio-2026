@@ -9,7 +9,7 @@
 }
 
 
-body.noise {
+/* body.noise {
     width: auto;
     height: auto;
     filter: url(#grainy);
@@ -17,7 +17,7 @@ body.noise {
 
 svg[height='0'] {
     position: fixed
-}
+} */
 
 body {
     background-color: var(--lightmode-bg);

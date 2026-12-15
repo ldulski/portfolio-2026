@@ -20,9 +20,10 @@
     --cherry: #C52233;
     --olive-green: #9EBC63;
     --baby-blue: #c9e3f8;
+    --gradient: linear-gradient(180deg, transparent, var(--rosewood));
 
     /* light mode colors */
-    --lightmode-bg: linear-gradient(180deg, transparent, var(--rosewood));
+    --lightmode-bg: var(--gradient);
     --lightmode-text: var(--jet-black);
     --lightmode-accent: var(--cherry);
 
