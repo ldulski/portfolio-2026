@@ -22,7 +22,7 @@
     --baby-blue: #c9e3f8;
 
     /* light mode colors */
-    --lightmode-bg: var(--gradient);
+    --lightmode-bg: var(--spring-wood);
     --lightmode-text: var(--jet-black);
     --lightmode-accent: var(--cherry);
     --lightmode-gradient: linear-gradient(180deg,rgba(244, 239, 230, 0) 50%, rgba(47, 14, 7, 0.74) 100%);
