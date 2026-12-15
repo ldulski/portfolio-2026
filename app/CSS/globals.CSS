@@ -68,13 +68,13 @@ body {
 
     /* nav + footer colors */
     nav {
-        background-color: var(--lightmode-bg);
-        box-shadow: inset 0px -8px 6px -6px rgba(99, 99, 99, 0.2);
+        background-color: var(--spring-wood);
+        box-shadow: inset 0px -14px 12px -12px rgba(99, 99, 99, 0.2);
     }
 
     footer {
-        background-color: var(--lightmode-bg);
-        box-shadow: inset 0px 8px 6px -6px rgba(99, 99, 99, 0.2);
+        background-color: var(--spring-wood);
+        box-shadow: inset 0px 14px 12px -12px rgba(99, 99, 99, 0.2);
     }
 
     /* project section colors */
