@@ -236,7 +236,7 @@ a {
     text-decoration: none;
 }
 
-nav.a{
+div.nav-links{
     font-size: var(--nav);
     font-weight: 600;
 }
