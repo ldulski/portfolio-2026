@@ -14,9 +14,10 @@ body {
     color: var(--lightmode-text);
 
     /* global color stylings */
-    section{
+    section.section-divider {
         border-top: 0.125rem solid var(--rosewood);
     }
+
     a {
         color: var(--lightmode-text);
     }
@@ -444,7 +445,7 @@ button#returnBtn {
     right: 1.875rem;
     z-index: 99;
     cursor: pointer;
-    padding: 0.875rem 1rem;
+    padding: 1rem 1.05rem;
     border: none;
     outline: none;
     border-radius: 2rem;
