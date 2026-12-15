@@ -11,7 +11,6 @@
 
 body {
     background-color: var(--lightmode-bg);
-    background: var(--lightmode-gradient);
     color: var(--lightmode-text);
 
     /* global color stylings */
@@ -329,7 +328,7 @@ footer {
 /* layout styles */
 body {
     margin: 2rem 4.5rem;
-    background-image: url(../images/noise-bg.png);
+    background-image: url(../images/noise-bg.png), linear-gradient(180deg, rgba(244, 239, 230, 0) 50%, rgba(47, 14, 7, 0.75) 100%);
     background-repeat: repeat-y;
     background-blend-mode: soft-light;
 }
