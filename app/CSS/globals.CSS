@@ -68,8 +68,12 @@ body {
     }
 
     /* nav + footer colors */
+    nav {
+        background-color: var(--lightmode-bg);
+        box-shadow: inset 0px -8px 6px -6px rgba(99, 99, 99, 0.2);
+    }
 
-    footer{
+    footer {
         background-color: var(--lightmode-bg);
         box-shadow: inset 0px 8px 6px -6px rgba(99, 99, 99, 0.2);
     }
