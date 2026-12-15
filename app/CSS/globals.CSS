@@ -403,13 +403,29 @@ img#ladybug-border {
 
 
 div.project-container {
-    max-width: 62.5rem;
+    max-width: 75rem;
     position: relative;
     margin: auto;
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
 }
 
 div.slides {
     display: none;
+}
+
+div.project-card{
+    display: flex;
+    flex-flow: row wrap;
+    /* max-width: 40.625rem;
+    height: 43.75rem; */
+    gap: 2rem;
+    padding: 1.25rem;
+    margin: 0;
+    overflow: hidden;
+    position: relative;
+    border-radius: 1.25rem;
 }
 
 
