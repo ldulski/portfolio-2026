@@ -373,17 +373,11 @@ section.hero aside {
     z-index: 99; */
 }
 
-span#ladybug-border {
-    background-image: url(../images/ladybug-border.png);
+img#ladybug-border {
     max-width: 100%;
     height: auto;
 }
 
-span#ladybug-border:hover {
-    background-image: url(../images/ladybug-border-hover.png);
-    transition-timing-function: 450ms ease-in-out;
-
-}
 
 div.project-container {
     display: flex;
