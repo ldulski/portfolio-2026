@@ -281,6 +281,8 @@ audio::-webkit-media-controls-time-remaining-display {
 
 /* nav and footer bars */
 nav {
+    position: sticky;
+    top: 0;
     display: flex;
     flex-flow: row wrap;
     align-items: center;
