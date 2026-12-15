@@ -73,6 +73,7 @@ body {
     /* nav + footer colors */
     nav {
         background-color: var(--spring-wood);
+        opacity: 1;
         box-shadow: inset 0px -14px 12px -12px rgba(99, 99, 99, 0.2);
     }
 
