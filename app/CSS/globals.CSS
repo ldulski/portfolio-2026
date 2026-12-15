@@ -292,6 +292,7 @@ audio::-webkit-media-controls-time-remaining-display {
 nav {
     position: sticky;
     top: 0;
+    z-index: 99;
     display: flex;
     flex-flow: row wrap;
     align-items: center;
@@ -384,7 +385,6 @@ section.hero {
 section.hero article {
     padding: 1rem;
     position: relative;
-    z-index: 99;
     right: 225px;
     top: 35px;
 }
