@@ -8,9 +8,15 @@
     font-family: var(--font-body);
 }
 
-html,
-body {
-    cursor: url(../images/hand-pointing.png), auto;
+
+body.noise {
+    width: auto;
+    height: auto;
+    filter: url(#grainy);
+}
+
+svg[height='0'] {
+    position: fixed
 }
 
 body {

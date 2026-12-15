@@ -11,6 +11,11 @@
     <script src="path/to/dist/feather.js"></script> 
 </head>
 <body class="noise">
+    <svg (width='0' height='0' aria-hidden='true')
+	    filter#grainy(x='0' y='0' width='100%' height='100%') filter#grainy(x='0' y='0' width='100%' height='100%')
+            feTurbulence(type='fractalNoise' baseFrequency='.537')
+            feColorMatrix(type='saturate' values='0')
+            feBlend(mode='multiply' in='SourceGraphic')></svg>
     <nav>
         <!-- <div class="dropdown" data-dropdown>
             <button class="dropbtn" data-dropdown-button>Selected Projects</button>
