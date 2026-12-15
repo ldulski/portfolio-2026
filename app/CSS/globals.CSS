@@ -231,7 +231,14 @@ p {
 }
 
 a {
+    font-family: var(--font-body);
+    font-size: var(--body);
     text-decoration: none;
+}
+
+nav.a{
+    font-size: var(--nav);
+    font-weight: 600;
 }
 
 li a {
