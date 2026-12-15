@@ -386,13 +386,13 @@ div.project-container {
     gap: 2rem;
     padding: 0;
     margin: 0;
-    justify-content: space-between;
+    justify-content: space-evenly;
 }
 
 div.project-card {
     display: flex;
     flex-flow: row wrap;
-    max-width: 34.375rem;
+    max-width: 40.625rem;
     height: 43.75rem;
     gap: 2rem;
     padding: 1.25rem;
