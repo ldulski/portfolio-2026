@@ -441,56 +441,32 @@ div.project-container button {
     top: 40%;
     z-index: 2;
     transform: translateY(-40%);
-    color: magenta;
+    color: var(--rosewood);
     cursor: pointer;
     padding: 0 0.5rem;
-    border-radius: 1rem;
-    background-color: rgba(0, 0, 0, 0.1);
-    height: 6.25rem;
-    width: auto;
+    border-radius: 0 0.125rem;
+    background-color: var(--spring-wood-low);
+    height: 100px;
+    width: 150px;
 }
 
 div.project-container button:hover,
 div.project-container button:focus {
-    color: var(--baby-blue);
-    background-color: rgba(0, 0, 0, 0.2);
+    color: var(--rosewood);
+    background-color: var(--spring-wood);
 }
 
 div.project-container button:focus {
-    outline: 0.025rem solid var(--baby-blue);
+    outline: 0.025rem solid var(--rosewood);
 }
 
 .carousel-button.prev {
-    left: -3rem;
+    left: -2rem;
 }
 
 .carousel-button.next {
-    right: -3rem;
+    right: -2rem;
 }
-
-/* a.prev,
-a.next {
-    cursor: pointer;
-    position: absolute;
-    top: 50%;
-    width: auto;
-    margin-top: -22px;
-    padding: 16px;
-    transition: 0.6s ease;
-    user-select: none;
-} */
-
-/* Position the "next button" to the right */
-/* .next {
-    right: 0;
-    border-radius: 3px 0 0 3px;
-} */
-
-/* On hover, add a black background color with a little bit see-through */
-/* .prev:hover,
-.next:hover {
-    background-color: rgba(0, 0, 0, 0.8);
-} */
 
 span.dot {
     text-align: center;
@@ -507,7 +483,7 @@ span.dot {
 
 .active,
 .dot:hover {
-    background-color: var(--olive-green);
+    background-color: var(--rosewood);
 }
 
 /* Fading animation */
