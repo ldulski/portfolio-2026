@@ -396,8 +396,7 @@ img#ladybug-border {
 }
 
 div.project-container {
-    width: 100vw;
-    height: 100vh;
+    width: 84.375rem;
     position: relative;
     margin: 1.5rem 0rem;
     display: flex;
@@ -446,13 +445,11 @@ div.project-container button {
     padding: 0 0.5rem;
     border-radius: 0 0.125rem;
     background-color: var(--spring-wood-low);
-    height: 100px;
-    width: 150px;
 }
 
 div.project-container button:hover,
 div.project-container button:focus {
-    color: var(--rosewood);
+    color: var(--baby-blue);
     background-color: var(--spring-wood);
 }
 
@@ -461,11 +458,11 @@ div.project-container button:focus {
 }
 
 .carousel-button.prev {
-    left: -2rem;
+    left: -3rem;
 }
 
 .carousel-button.next {
-    right: -2rem;
+    right: -3rem;
 }
 
 span.dot {
