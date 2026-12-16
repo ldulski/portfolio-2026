@@ -434,16 +434,29 @@ div.project-content p {
 }
 
 
-div.project-container button{
+div.project-container button {
     position: absolute;
     border: none;
     background: none;
     font-size: 4rem;
     top: 50%;
     z-index: 2;
-    transform: translateY(-50%)
+    transform: translateY(-50%);
+    color: magenta;
+    cursor: pointer;
+    padding: 0 0.5rem;
+    background-color: rgba(0, 0, 0, 0.1);
 }
 
+div.project-container button:hover,
+div.project-container button:focus {
+    color: var(--baby-blue);
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+div.project-container button:focus {
+    outline: 0.025rem solid var(--baby-blue);
+}
 
 /* a.prev,
 a.next {
