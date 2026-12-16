@@ -25,7 +25,7 @@
     --lightmode-bg: var(--spring-wood);
     --lightmode-text: var(--jet-black);
     --lightmode-accent: var(--cherry);
-    --lightmode-gradient: linear-gradient(180deg, rgba(244, 239, 230, 0) 25%, rgba(47, 14, 7, 0.74) 100%);
+    --lightmode-gradient: linear-gradient(180deg, rgba(244, 239, 230, 1) 0%, rgba(47, 14, 7, 0.5) 100%);
 
     /* dark mode colors */
 
