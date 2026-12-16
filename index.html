@@ -41,11 +41,12 @@
             <p class="subheader-small">Projects</p>
             <h2>All my various creative endeavors</h2>
         </div>
-        <div class="project-container" aria-label="Project Carousel">
-            <button class="carousel-button prev"><i data-feather="chevron-left" width="4rem" height="4rem"></i></button>
-            <button class="carousel-button next"><i data-feather="chevron-right" width="4rem" height="4rem"></i></button>
+        <div class="project-container" aria-label="Project Carousel" data-carousel>
+            <button class="carousel-button prev" data-carousel-button="prev"><i data-feather="chevron-left" width="4rem" height="4rem"></i></button>
+            <button class="carousel-button next" data-carousel-button="next"><i data-feather="chevron-right" width="4rem" height="4rem"></i></button>
             <!-- slides -->
-            <div class="project-card slides">
+             <div data-slides>
+                <div class="project-card slides" data-active>
                 <img src="../portfolio-2026/app/images/RITF-cover.png" alt="Cover art for the game Rotten is the Fruit" class="project-img">
                 <div class="project-content">
                     <a class="project-tags">Art Direction / Sound Design</a>
@@ -53,8 +54,8 @@
                     <p>The world is dying. The Gods are restless.Rotten is the Fruit a 2D narrative-rich, platformer game retelling the "Abduction of Persephone" Greek myth.</p>
                     <a href="../portfolio-2026/pages/ritf.HTML" class="btn-primary">See More</a>
                 </div>
-            </div>
-            <div class="project-card slides">
+                </div>
+                <div class="project-card slides">
                 <img src="../portfolio-2026/app/images/cc-tarot-hero.png" alt="Cover art for the Community & Connection Pocket Tarot" class="project-img">
                 <div class="project-content">
                     <a class="project-tags">Print Design / Community Organizing</a>
@@ -62,8 +63,8 @@
                     <p>Washington, D.C. at your fingertips. The Community & Connection Pocket Tarot is a travel-sized tarot deck featuring artwork contributed by more than 20 diverse artists.</p>
                     <a href="../portfolio-2026/pages/cc-tarot.html" class="btn-primary">See More</a>
                 </div>
-            </div>
-            <div class="project-card slides">
+                </div>
+                <div class="project-card slides">
                 <img src="../portfolio-2026/app/images/DublinDips_Stickers_GrandPrize.png" alt="Cover art for the Dublin Dips Ballroom Sessions" class="project-img">
                 <div class="project-content">
                     <a class="project-tags">Promotional Design</a>
@@ -71,8 +72,8 @@
                     <p>Design work for various clients in the ballroom scene span across the United States and Europe.</p>
                     <a href="../portfolio-2026/pages/ballroom.html" class="btn-primary">See More</a>
                 </div>
-            </div>
-            <div class="project-card slides">
+                </div>
+                <div class="project-card slides">
                 <img src="../portfolio-2026/app/images/retellings-homepage.png" alt="Website mockup for Retellings website" class="project-img">
                 <div class="project-content">
                     <a class="project-tags">Website Design / Accessibility</a>
@@ -80,7 +81,8 @@
                     <p>Retellings is a website celebrating James Joyce's book “Dubliners” and the history of Dublin, Ireland, featuring a guided audio tour, the life of James Joyce, and over 50 locations from the book.</p>
                     <a href="../portfolio-2026/pages/retellings.html" class="btn-primary">See More</a>
                 </div>
-            </div>
+                </div>
+             </div>
             <!-- Next and previous buttons -->
             <!-- <a class="prev" onclick="plusSlides(-1)"><i data-feather="chevron-left"></i></a>
             <a class="next" onclick="plusSlides(1)"><i data-feather="chevron-right"></i></a> -->
