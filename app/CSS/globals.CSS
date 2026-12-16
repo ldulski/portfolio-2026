@@ -457,7 +457,7 @@ div.project-container button:focus {
 }
 
 div.project-container button:focus {
-    outline: 0.025rem solid var(--rosewood);
+    outline: none;
 }
 
 .carousel-button.prev {
