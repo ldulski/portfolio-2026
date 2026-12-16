@@ -397,11 +397,12 @@ img#ladybug-border {
 
 
 
-section#projects{
+section#projects {
     display: flex;
     flex-flow: row wrap;
     justify-content: center;
 }
+
 div.project-container {
     max-width: 84.375rem;
     position: relative;
@@ -443,14 +444,17 @@ div.project-container button {
     position: absolute;
     border: none;
     background: none;
-    font-size: 4rem;
-    top: 50%;
+    font-size: 6rem;
+    top: 40%;
     z-index: 2;
-    transform: translateY(-50%);
+    transform: translateY(-40%);
     color: magenta;
     cursor: pointer;
     padding: 0 0.5rem;
+    border-radius: 1rem;
     background-color: rgba(0, 0, 0, 0.1);
+    height: 6.25rem;
+    width: auto;
 }
 
 div.project-container button:hover,
@@ -463,12 +467,12 @@ div.project-container button:focus {
     outline: 0.025rem solid var(--baby-blue);
 }
 
-.carousel-button.prev{
-    left: 1rem;
+.carousel-button.prev {
+    left: -3rem;
 }
 
-.carousel-button.next{
-    right: 1rem;
+.carousel-button.next {
+    right: -3rem;
 }
 
 /* a.prev,
