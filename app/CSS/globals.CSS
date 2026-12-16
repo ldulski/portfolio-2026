@@ -397,6 +397,11 @@ img#ladybug-border {
 
 
 
+section#projects{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+}
 div.project-container {
     max-width: 84.375rem;
     position: relative;
@@ -456,6 +461,14 @@ div.project-container button:focus {
 
 div.project-container button:focus {
     outline: 0.025rem solid var(--baby-blue);
+}
+
+.carousel-button.prev{
+    left: 1rem;
+}
+
+.carousel-button.next{
+    right: 1rem;
 }
 
 /* a.prev,
