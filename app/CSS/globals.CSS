@@ -8,15 +8,6 @@
     font-family: var(--font-body);
 }
 
-html {
-  font-size: 17px;
-}
-@media (max-width: 768px) {
-  html { font-size: 16px; }
-}
-@media (max-width: 375px) {
-  html { font-size: 16px; }
-}
 
 
 body {
@@ -235,9 +226,24 @@ p {
     font-size: var(--body);
 }
 
-.small {
+p.subheader-large {
+    font-family: var(--font-body);
+    font-size: var(--subheader);
+    font-weight: 600;
+}
+
+p.subheader-small {
+    font-family: var(--font-body);
+    font-size: var(--caption);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+}
+
+p.caption {
     font-family: var(--font-body);
     font-size: var(--small);
+    margin-top: 1rem;
 }
 
 a {
@@ -263,25 +269,6 @@ li {
     margin-top: 1.25rem;
 }
 
-p.subheader-large {
-    font-family: var(--font-body);
-    font-size: var(--subheader);
-    font-weight: 600;
-}
-
-p.subheader-small {
-    font-family: var(--font-body);
-    font-size: var(--caption);
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.2em;
-}
-
-p.caption {
-    font-family: var(--font-body);
-    font-size: var(--small);
-    margin-top: 1rem;
-}
 
 /* ── Current time display ── */
 audio::-webkit-media-controls-current-time-display {
@@ -379,10 +366,10 @@ a.btn-primary {
     font-size: var(--button);
     font-weight: 600;
     text-align: center;
-    margin-top: 2rem;
-    padding: 0.875rem 1rem;
-    border-radius: 1.25rem;
-    width: 21.875rem;
+    margin-top: 1rem;
+    padding: 0.625rem 0.938rem;
+    border-radius: 1.875rem;
+    width: 15.625rem;
 }
 
 /* project section */
@@ -415,7 +402,7 @@ img#ladybug-border {
 div.project-container {
     max-width: 84.375rem;
     position: relative;
-    margin: auto;
+    margin: 1.5rem 0rem;
     display: flex;
     flex-flow: row wrap;
     justify-content: center;
@@ -441,6 +428,11 @@ div.project-content {
     gap: 0.625rem;
     display: flex;
     flex-flow: column nowrap;
+}
+
+div.project-content p {
+    max-width: 31.25rem;
+    font-size: 1.333rem;
 }
 
 a.prev,
