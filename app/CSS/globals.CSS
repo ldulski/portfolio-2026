@@ -434,6 +434,9 @@ div.project-content p {
 
 div.project-container button {
     position: absolute;
+    display: flex;
+    justify-content: center;
+    align-content: center;
     border: none;
     background: none;
     font-size: 6rem;
@@ -442,7 +445,7 @@ div.project-container button {
     transform: translateY(-40%);
     color: var(--rosewood);
     cursor: pointer;
-    padding: 0 0.5rem;
+    padding: 1rem 0.938rem;
     border-radius: 0 0.125rem;
     background-color: var(--spring-wood-low);
 }
