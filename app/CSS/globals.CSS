@@ -127,10 +127,10 @@ body {
     }
 
     /* individual project pages */
-    div.flex-child-01,
+    /* div.flex-child-01,
     div.flex-child-04 {
         border-bottom: 0.125rem solid var(--rosewood);
-    }
+    } */
 
     audio {
         /* Our classical border treatment */
@@ -385,8 +385,6 @@ section.hero article {
 
 section.hero aside {
     max-width: 350px;
-    /* position: relative;
-    z-index: 99; */
 }
 
 img#ladybug-border {
@@ -514,11 +512,6 @@ img.project-img {
     margin-bottom: 1rem;
 }
 
-/* div.project-card:hover {
-    filter: none;
-    transition-timing-function: 450ms ease-in-out;
-} */
-
 a.project-tags {
     padding: 0.875rem 1rem;
     border-radius: 1.25rem;
@@ -554,56 +547,7 @@ img#portfolio-banner {
 
 /* about page layout styles */
 
-section.card-wrapper {
-    perspective: 187.5rem;
-}
 
-div.card {
-    max-width: 100%;
-    height: auto;
-    transform-style: preserve-3d;
-    transition: transform .8s ease-in-out;
-    cursor: pointer;
-    box-shadow: 0.313rem 0.313rem 0.625rem rgba(0, 0, 0, 0.2), -0.313rem -0.313rem 0.625rem rgba(0, 0, 0, 0.05);
-}
-
-div.card:hover {
-    transform: rotateY(180deg);
-}
-
-.card-front,
-.card-back {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    backface-visibility: hidden;
-}
-
-.card-back {
-    display: flex;
-    flex-flow: column wrap;
-    justify-content: center;
-    align-items: center;
-    transform: rotateY(180deg);
-    box-shadow: 0 1.25rem 2.5rem rgba(0, 0, 0, 0.1);
-}
-
-div.card-subheader {
-    display: flex;
-    flex-flow: column wrap;
-    align-items: center;
-    justify-content: center;
-    width: 21.875rem;
-}
-
-div.card-info {
-    max-width: 46.875rem;
-}
-
-div.card-front img {
-    object-fit: cover;
-    width: 100%;
-}
 
 /* accessibility page */
 section.accessibility-section {
@@ -638,18 +582,19 @@ td {
     padding: 1.25rem;
 }
 
-/* project page styles */
+/* individual project page styles */
 section.flex-parent {
     display: flex;
     flex-flow: column wrap;
     gap: 2rem;
-    justify-content: space-around;
+    justify-content: space-between;
 }
 
 div.project-info-wrapper {
     display: flex;
     flex-flow: row wrap;
     gap: 2rem;
+    justify-content: space-between;
 }
 
 div.flex-child-01 {
@@ -661,7 +606,7 @@ div.flex-child-01 {
     min-width: 67.5rem;
 }
 
-p.project-description {
+p#project-description {
     margin-bottom: 2rem;
 }
 
@@ -679,7 +624,7 @@ div.flex-child-02 {
 }
 
 div.flex-child-03 {
-    max-width: 68.75rem;
+    max-width: 62.5rem;
     height: auto;
 }
 
