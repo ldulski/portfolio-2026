@@ -409,10 +409,13 @@ div.slides {
     position: absolute;
     inset: 0;
     opacity: 0;
+    transition: 200ms opacity ease-in-out;
+    transition-delay: 200ms;
 }
 
 div.slide[data-active] {
     opacity: 1;
+    transition-delay: 0;
 }
 
 div.project-card {
