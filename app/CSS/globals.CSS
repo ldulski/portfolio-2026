@@ -395,16 +395,9 @@ img#ladybug-border {
     height: auto;
 }
 
-
-
-section#projects {
-    display: flex;
-    flex-flow: row wrap;
-    justify-content: center;
-}
-
 div.project-container {
-    max-width: 84.375rem;
+    width: 100vw;
+    height: 100vh;
     position: relative;
     margin: 1.5rem 0rem;
     display: flex;
