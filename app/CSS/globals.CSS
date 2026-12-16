@@ -8,6 +8,16 @@
     font-family: var(--font-body);
 }
 
+html {
+  font-size: 17px;
+}
+@media (max-width: 768px) {
+  html { font-size: 16px; }
+}
+@media (max-width: 375px) {
+  html { font-size: 16px; }
+}
+
 
 body {
     background-color: var(--lightmode-gradient);
@@ -409,6 +419,7 @@ div.project-container {
     display: flex;
     flex-flow: row wrap;
     justify-content: center;
+    gap: 2rem;
 }
 
 div.slides {
@@ -463,6 +474,7 @@ span.dot {
     width: 15px;
     margin: 0 2px;
     background-color: var(--spring-wood-low);
+    border: 0.025rem solid var(--jet-black);
     border-radius: 50%;
     display: inline-block;
     transition: background-color 0.6s ease;
@@ -489,44 +501,11 @@ span.dot {
     }
 }
 
-/* div.project-container {
-    display: flex;
-    flex-flow: row wrap;
-    gap: 2rem;
-    padding: 0;
-    margin: 0;
-    justify-content: space-evenly;
-}
-
-div.project-card {
-    display: flex;
-    flex-flow: row wrap;
-    max-width: 40.625rem;
-    height: 43.75rem;
-    gap: 2rem;
-    padding: 1.25rem;
-    margin: 0;
-    overflow: hidden;
-    position: relative;
-    border-radius: 1.25rem;
-    filter: sepia(50%);
-}
-
-
-div.project-content {
-    gap: 0.625rem;
-    display: flex;
-    flex-flow: column nowrap;
-}
-
-div.project-content p {
-    max-width: 31.25rem;
-} */
-
 img.project-img {
     width: 100%;
     height: auto;
     border-radius: 1.25rem;
+    margin-bottom: 1rem;
 }
 
 /* div.project-card:hover {
@@ -560,7 +539,7 @@ button#returnBtn {
 }
 
 img#portfolio-banner {
-    margin: 0 4.5rem;
+    margin: 2rem 4.5rem;
     max-width: 21.875rem;
     height: auto;
     z-index: 99;
