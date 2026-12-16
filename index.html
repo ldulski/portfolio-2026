@@ -36,12 +36,14 @@
             <p class="subheader-large">A multi-disciplinary designer who rolls every D20 with a +10 modifier to charisma</p>
         </article>
     </section>
-    <section id="projects"class="section-divider">
+    <section id="projects"class="section-divider" aria-label="Selected Projects">
         <div class="projects-header">
             <p class="subheader-small">Projects</p>
             <h2>All my various creative endeavors</h2>
         </div>
-        <div class="project-container">
+        <div class="project-container" aria-label="Project Carousel">
+            <button class="carousel-button prev"><i data-feather="chevron-left"></i></button>
+            <button class="carousel-button next"><i data-feather="chevron-right"></i></button>
             <!-- slides -->
             <div class="project-card slides">
                 <img src="../portfolio-2026/app/images/RITF-cover.png" alt="Cover art for the game Rotten is the Fruit" class="project-img">
@@ -80,8 +82,8 @@
                 </div>
             </div>
             <!-- Next and previous buttons -->
-            <a class="prev" onclick="plusSlides(-1)"><i data-feather="chevron-left"></i></a>
-            <a class="next" onclick="plusSlides(1)"><i data-feather="chevron-right"></i></a>
+            <!-- <a class="prev" onclick="plusSlides(-1)"><i data-feather="chevron-left"></i></a>
+            <a class="next" onclick="plusSlides(1)"><i data-feather="chevron-right"></i></a> -->
             <!-- The dots/circles -->
             <div>
                 <span class="dot" onclick="currentSlide(1)"></span>
