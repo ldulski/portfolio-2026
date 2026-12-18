@@ -584,8 +584,6 @@ img#portfolio-banner {
     position: relative;
 }
 
-/* about page layout styles */
-
 
 
 /* accessibility page */
@@ -679,6 +677,7 @@ div.flex-child-04 {
     padding-bottom: 2rem;
     justify-content: center;
     align-items: center;
+    width: 62.5rem;
 }
 
 div.image-scroll-text {
