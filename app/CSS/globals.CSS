@@ -263,6 +263,11 @@ blockquote {
     border-left: 0.25rem solid var(--olive-green);
 }
 
+span.standout-text {
+    font-style: italic;
+    color: var(--cherry);
+}
+
 a {
     font-family: var(--font-body);
     font-size: var(--body);
