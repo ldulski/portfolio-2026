@@ -376,7 +376,7 @@ a.btn-primary {
     font-weight: 600;
     text-align: center;
     margin-top: 1rem;
-    padding: 0.625rem 0.938rem;
+    padding: 0.625rem 1rem;
     border-radius: 1.875rem;
     width: 15.625rem;
 }
@@ -759,10 +759,8 @@ img.gallery-item:hover {
 
 .modal-content {
     position: relative;
-    max-width: 50%;
+    max-width: 35%;
     height: auto;
-    /* max-width: 90%;
-    max-height: 90%; */
     border-radius: 0.125rem;
     overflow: hidden;
     animation: zoomIn 0.5s;
@@ -783,11 +781,20 @@ img.gallery-item:hover {
     opacity: 1;
 }
 
+.caption {
+    position: absolute;
+    bottom: 1rem;
+    width: 100%;
+    text-align: center;
+    color: var(--spring-wood);
+    font-size: var(--caption);
+}
+
 /* Close button */
 .close {
     position: absolute;
     top: 0.625rem;
-    right: 0.938rem;
+    right: 1rem;
     font-size: 2.188rem;
     font-weight: bold;
     cursor: pointer;
