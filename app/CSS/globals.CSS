@@ -653,7 +653,7 @@ div.flex-child-03 {
     height: auto;
 }
 
-div.flex-child-03 img {
+div.flex-child-02 img, div.flex-child-03 img {
     max-width: 100%;
     height: auto;
 }
