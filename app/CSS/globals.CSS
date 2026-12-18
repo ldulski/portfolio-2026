@@ -104,6 +104,11 @@ body {
         background-color: rgba(0, 0, 0, 0.8);
     }
 
+    .caption {
+        background-color: rgba(0, 0, 0, 0.8);
+        color: var(--spring-wood);
+    }
+
     span.close {
         color: var(--spring-wood);
     }
@@ -261,6 +266,7 @@ p.quote-caption {
     margin-top: 1rem;
     line-height: 1.25rem;
 }
+
 
 blockquote {
     font-family: var(--font-headers);
@@ -675,7 +681,12 @@ div.flex-child-04 {
     align-items: center;
 }
 
+div.image-scroll-text{
+    max-width: 31.25rem;
+}
+
 div.image-scroll-container {
+    margin-top: 1rem;
     max-width: 46.875rem;
     padding: 1.25rem;
     overflow-y: scroll;
@@ -825,7 +836,6 @@ img.gallery-item:hover {
     bottom: 1rem;
     width: 100%;
     text-align: center;
-    color: var(--spring-wood);
     font-size: var(--caption);
 }
 
