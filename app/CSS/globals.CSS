@@ -794,12 +794,13 @@ img.gallery-item:hover {
 .close {
     position: absolute;
     top: 0.625rem;
-    right: 1rem;
+    right: 4rem;
     font-size: 2.188rem;
     font-weight: bold;
     cursor: pointer;
     transition: transform 0.3s;
 }
+
 
 @media screen and (max-width: 768px) {
     .gallery-item {
