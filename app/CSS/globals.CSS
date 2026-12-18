@@ -250,14 +250,21 @@ p.subheader-small {
 
 p.caption {
     font-family: var(--font-body);
-    font-size: var(--small);
+    font-size: var(--caption);
+    margin-top: 1rem;
+    line-height: 1.25rem;
+}
+
+p.quote-caption {
+    font-family: var(--font-body);
+    font-size: var(--caption);
     margin-top: 1rem;
     line-height: 1.25rem;
 }
 
 blockquote {
     font-family: var(--font-headers);
-    font-size: var(--h4);
+    font-size: var(--h5);
     font-weight: 600;
     padding-left: 1rem;
     border-left: 0.25rem solid var(--olive-green);
@@ -653,7 +660,8 @@ div.flex-child-03 {
     height: auto;
 }
 
-div.flex-child-02 img, div.flex-child-03 img {
+div.flex-child-02 img,
+div.flex-child-03 img {
     max-width: 100%;
     height: auto;
 }
