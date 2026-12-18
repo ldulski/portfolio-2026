@@ -673,10 +673,17 @@ div.flex-child-04 {
 }
 
 div.image-scroll-container {
+    max-width: 28.125rem;
     padding: 1.25rem;
     overflow-y: scroll;
     max-height: 53.125rem;
     border-radius: 1.25rem;
+}
+
+img.image-scroll {
+    max-width: 100%;
+    height: auto;
+
 }
 
 div.flex-child-05 {
