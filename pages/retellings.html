@@ -1,11 +1,230 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" style="scroll-behavior: smooth;">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Retellings</title>
+    <link rel="stylesheet" href="../app/CSS/globals.CSS">
+    <link rel="stylesheet" href="../app/CSS/variable.CSS">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <script src="../app/JS/script.JS" defer></script>
+    <script src="path/to/dist/feather.js"></script>
+    <script src="../app/JS/modal.js" defer></script>
 </head>
-<body>
-    
+<body >
+    <nav>
+        <a class="logo" href="../index.html"><img src="../app/images/crest-draft.png" alt="decorative image"></a>
+        <div class="nav-links">
+            
+            <a href="../pages/about.HTML">About Me</a>
+            <a href="../pages/contact.html">Contact</a>
+            <a href="../pages/accessibility.html">Accessibility Plan</a>
+            <div class="toggle"></div>
+            <div class="nav-social-icons">
+                <a href="https://github.com/ldulski" target="_blank"><i data-feather="github"></i></a>
+                <a href="https://www.linkedin.com/in/logan-dulski-a34032164/" target="_blank"><i data-feather="linkedin"></i></a>
+                <a href="https://www.instagram.com/loganstjohn.png/" target="_blank"><i data-feather="instagram"></i></a>
+            </div>
+        </div>
+        </div>
+    </nav>
+    <section class="flex-parent">
+        <div class="project-info-wrapper">
+            <p class="subheader-small">Project Overview</p>     
+            <div class="flex-child-01">
+                <div class="project-info">
+                    <h2>Retellings</h2>
+                    <p><b>Project Role(s): </b>Logo designer, Project manager, Audio editor, Voice actor, and Front-end developer</p>
+                    <p><b>Year: </b>2026</p>
+                    <p class="subheader-large">Where history and literature meet</p>
+                </div>
+                <div>
+                    <p id="project-description"><b>Reteelings</b> is a website celebrating James Joyce's book “Dubliners” and the history of Dublin, Ireland, featuring a guided audio tour, the life of James Joyce, and over 50 locations from the book.</p>
+                    <a class="btn-primary" href="http://www.retellingdubliners.com/pages/about.html" target="_blank">View Website</a>
+                </div>
+            </div>
+            <div class="flex-child-02">
+                <h3>Sound Design</h3>
+                <p>For the Retellings Walking Tour, vistors can use our audio guide to explore James Joyce's Dublin at their own pace. All of our audio features prioritize accessibility such as removing the "autoplay" function to respect user autonomy and prevent disruption to screen readers. Each audio element has been paired with a full text transcript and captions where applicable, so that users with hearing impairments can also participate fully in the literary content. </p>
+                <div>
+                    <div>
+                        <h4>Welcome to the Retellings Walking Tour</h4>
+                        <audio controls controlsList="nodownload">
+                            <source src="../app/audio/welcome_v2.mp3" type="audio/mpeg">
+                            <source src="../app/audio/welcome_v2.ogg" type="audio/ogg">
+                        </audio>
+                    </div>
+                    <div>
+                        <h4>Trinity College Dublin</h4>
+                        <audio controls controlsList="nodownload">
+                            <source src="../app/audio/Trinity.mp3" type="audio/mpeg">
+                            <source src="../app/audio/Trinity.ogg" type="audio/ogg">
+                        </audio>
+                    </div>
+                    <div>
+                        <h4>St. Stephen's Green Park</h4>
+                        <audio controls controlsList="nodownload">
+                            <source src="../app/audio/stephensgreen.mp3" type="audio/mpeg">
+                            <source src="../app/audio/stephensgreen.ogg" type="audio/ogg">
+                        </audio>
+                    </div>
+                </div>
+            </div>
+            <div class="flex-child-03">
+                <h3>Web Development Team</h3>
+                <figure>
+                    <img src="../app/images/retellings-team.jpg" alt="Group photo of the Retellings Web Development Team">
+                    <figcaption class="small">(from left to right in photo)</figcaption>
+                </figure>
+                <ul>
+                    <li><b>Nashwa Hamido: </b>Accessibility Reviewer, Logo Designer, Front-end Developer</li>
+                    <li><b>Logan Dulski: </b>Logo designer, Project manager, Audio editor, Voice actor, and Front-end developer</li>
+                    <li><b>Ge You: </b>Interface Designer, Image Editor, Front-end Developer</li>
+                    <li><b>Emma Sun: </b>Wireframer, Copywriter, Illustrator, Front-end Developer</li>
+                    <li><b>Yayi Liu: </b>Photographer, Copywriter, Front-end Developer</li>
+                </ul>
+            </div>
+            <div class="flex-child-04">
+                <video controls controlsList="nodownload" muted>
+                    <source src="../app/videos/RITF-gameplay-underworld.mp4" type="video/mp4">
+                    <source src="../app/videos/RITF-gameplay-underworld.ogv" type="video/ogv">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+        <div class="project-image-gallery">
+            <h3>Image Gallery</h3>
+            <div class="flex-child-05">
+                <div>
+                    <img src="../app/images/RITF_Persephone_draft.png" alt="Persephone character art draft" class="gallery-item" onclick="openModal('modal1', 'Persephone character art draft')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF_Persephone_HUD.png" alt="Persephone HUD character art" class="gallery-item" onclick="openModal('modal2', 'Persephone HUD character art')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF_Daphne_draft.png" alt="Daphne character art draft" class="gallery-item" onclick="openModal('modal3', 'Daphne character art draft')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF_Daphne_HUD.png" alt="Daphne HUD character art" class="gallery-item" onclick="openModal('modal4', 'Daphne HUD character art')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF-cover.png" alt="Rotten is the Fruit in-game menu" class="gallery-item" onclick="openModal('modal5', 'Rotten is the Fruit in-game menu')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF-constellation-minigame-mockup.png" alt="In-game mini-game mockup" class="gallery-item" onclick="openModal('modal6', 'Constellation puzzle mini-game mockup')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF_UI_Dialogue_Mockup.png" alt="In-game dialog mockup" class="gallery-item" onclick="openModal('modal7', 'In-game dialog mockup')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF-UI_Journal_Mockup.png" alt="In-game journal mockup" class="gallery-item" onclick="openModal('modal8', 'In-game journal mockup')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF_TempleExterior.jpg" alt="Temple of Demeter exterior environment art" class="gallery-item" onclick="openModal('modal9', 'Temple of Demeter exterior environment art')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF_showcase_01.JPG" alt="Interactive Digital Media 2026 Showcase merch table laid with stickers, rose petals, confetti, and other promotional items" class="gallery-item" onclick="openModal('modal10', 'Interactive Digital Media 2026 Showcase merch table laid with stickers, rose petals, confetti, and other promotional items')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF_showcase_02.JPG" alt="Interactive Digital Media 2026 Showcase digtal table display" class="gallery-item" onclick="openModal('modal11', 'Interactive Digital Media 2026 Showcase digtal table display')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF_showcase_03.JPG" alt="Interactive Digital Media 2026 Showcase case study display board" class="gallery-item" onclick="openModal('modal12', 'Interactive Digital Media 2026 Showcase case study display board')">
+                </div>
+            </div>
+            <!-- modal -->
+            <div class="modal-wrapper">
+                <div id="modal1" class="modal">
+                    <span class="close" onclick="closeModal('modal1')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF_Persephone_draft.png" alt="Persephone character art draft" class="modal-content">
+                    <div class="caption">
+                    </div>
+                </div>
+                <div id="modal2" class="modal">
+                    <span class="close" onclick="closeModal('modal2')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF_Persephone_HUD.png" alt="Persephone HUD character art" class="modal-content">
+                    <div class="caption">
+                    </div>
+                </div>
+                <div id="modal3" class="modal">
+                    <span class="close" onclick="closeModal('modal3')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF_Daphne_draft.png" alt="Daphne character art draft" class="modal-content">
+                    <div class="caption">
+                    </div>
+                </div>
+                <div id="modal4" class="modal">
+                    <span class="close" onclick="closeModal('modal4')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF_Daphne_HUD.png" alt="Daphne HUD character art" class="modal-content">
+                    <div class="caption">
+                    </div>
+                </div>
+                <div id="modal5" class="modal">
+                    <span class="close" onclick="closeModal('modal5')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF-cover.png" alt="Rotten is the Fruit in-game menu" class="modal-content">
+                    <div class="caption">
+                    </div>
+                </div>
+                <div id="modal6" class="modal">
+                    <span class="close" onclick="closeModal('modal6')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF-constellation-minigame-mockup.png" alt="In-game mini-game mockup" class="modal-content">
+                    <div class="caption">
+                    </div>
+                </div>
+                <div id="modal7" class="modal">
+                    <span class="close" onclick="closeModal('modal7')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF_UI_Dialogue_Mockup.png" alt="In-game dialog mockup" class="modal-content">
+                    <div class="caption">
+                    </div>
+                </div>
+                <div id="modal8" class="modal">
+                    <span class="close" onclick="closeModal('modal8')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF-UI_Journal_Mockup.png" alt="In-game journal mockup" class="modal-content">
+                    <div class="caption">
+                    </div>
+                </div>
+                <div id="modal9" class="modal">
+                    <span class="close" onclick="closeModal('modal9')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF_TempleExterior.jpg" alt="Temple of Demeter exterior environment art" class="modal-content">
+                    <div class="caption">
+                    </div>
+                </div>
+                <div id="modal10" class="modal">
+                    <span class="close" onclick="closeModal('modal10')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF_showcase_01.JPG" alt="Interactive Digital Media 2026 Showcase merch table laid with stickers, rose petals, confetti, and other promotional items" class="modal-content">
+                    <div class="caption">
+                    </div>
+                </div>
+                <div id="modal11" class="modal">
+                    <span class="close" onclick="closeModal('modal11')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF_showcase_02.JPG" alt="Interactive Digital Media 2026 Showcase digtal table display" class="gallery-item" onclick="openModal('modal11', 'Mockup11')">
+                    <div class="caption">
+                    </div>
+                </div>
+                <div id="modal12" class="modal">
+                    <span class="close" onclick="closeModal('modal12')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF_showcase_03.JPG" alt="Interactive Digital Media 2026 Showcase case study display board" class="modal-content">
+                    <div class="caption">                    
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div>
+        <!-- anti-ai statement -->
+        <img id="portfolio-banner" src="../app/images/Portfolio_Banner.svg" alt="Medival banner illustration reading Human Made Designs. Fuck AI">
+    </div>
+    <footer>
+        <p class="small-text">2026 Logan St. John. All Rights reserved</p>
+        <ul class="nav-social-icons">
+            <li><a href="https://github.com/ldulski" target="_blank"><i data-feather="github"></i></a></li>
+            <li><a href="https://www.linkedin.com/in/logan-dulski-a34032164/" target="_blank"><i data-feather="linkedin"></i></a></li>
+            <li><a href="https://www.instagram.com/loganstjohn.png/" target="_blank"><i data-feather="instagram"></i></a></li>
+        </ul>
+        <a href="../pages/accessibility.html" class="small-text">Accessibility Plan</a>
+    </footer>
 </body>
+    <!-- loading icons script -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>feather.replace();</script>
 </html>

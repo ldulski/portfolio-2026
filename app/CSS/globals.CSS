@@ -460,7 +460,7 @@ div.project-container button {
     transform: translateY(-40%);
     color: var(--rosewood);
     cursor: pointer;
-    padding: 1rem 0.938rem;
+    padding: 1rem;
     border-radius: 0 0.125rem;
     background-color: var(--spring-wood-low);
 }
@@ -759,7 +759,7 @@ img.gallery-item:hover {
 
 .modal-content {
     position: relative;
-    max-width: 35%;
+    max-width: 45%;
     height: auto;
     border-radius: 0.125rem;
     overflow: hidden;
