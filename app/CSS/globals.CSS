@@ -670,14 +670,17 @@ div.flex-child-04 {
     display: flex;
     flex-flow: column wrap;
     padding-bottom: 2rem;
+    justify-content: center;
+    align-items: center;
 }
 
 div.image-scroll-container {
-    max-width: 28.125rem;
+    max-width: 46.875rem;
     padding: 1.25rem;
     overflow-y: scroll;
-    max-height: 53.125rem;
-    border-radius: 1.25rem;
+    scrollbar-color: var(--rosewood);
+    max-height: 28.125rem;
+    border: 0.025rem solid var(--rosewood);
 }
 
 img.image-scroll {
