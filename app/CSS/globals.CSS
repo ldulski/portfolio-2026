@@ -9,7 +9,8 @@
 }
 
 body {
-    background-color: var(--lightmode-gradient);
+    background: var(--spring-wood);
+    background: linear-gradient(180deg, rgba(244, 239, 230, 1) 0%, rgba(47, 14, 7, 0.5) 100%);
     color: var(--lightmode-text);
 
     /* global color stylings */
@@ -107,6 +108,7 @@ body {
     .modal-caption {
         background-color: rgba(0, 0, 0, 0.8);
         color: var(--spring-wood);
+        box-shadow: inset 0px -14px 12px -12px rgba(99, 99, 99, 0.2);
     }
 
     span.close {
@@ -656,12 +658,12 @@ div.project-info p {
 }
 
 div.flex-child-02 {
-    max-width: 28.125rem;
+    max-width: 34.375rem;
     height: auto;
 }
 
 div.flex-child-03 {
-    max-width: 62.5rem;
+    max-width: 53.125rem;
     height: auto;
 }
 
@@ -672,7 +674,7 @@ div.flex-child-03 img {
 }
 
 div.flex-child-04 {
-display: flex;
+    display: flex;
     padding-bottom: 2rem;
     justify-content: space-between;
     gap: 2rem;
