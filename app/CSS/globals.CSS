@@ -229,12 +229,14 @@ h6 {
 p {
     font-family: var(--font-body);
     font-size: var(--body);
+    line-height: 1.75rem;
 }
 
 p.subheader-large {
     font-family: var(--font-body);
     font-size: var(--subheader);
     font-weight: 600;
+    line-height: 1.75rem;
 }
 
 p.subheader-small {
@@ -243,12 +245,14 @@ p.subheader-small {
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.2em;
+    line-height: 1.75rem;
 }
 
 p.caption {
     font-family: var(--font-body);
     font-size: var(--small);
     margin-top: 1rem;
+    line-height: 1.25rem;
 }
 
 a {
@@ -755,7 +759,7 @@ img.gallery-item:hover {
 
 .modal-content {
     position: relative;
-    max-width: 75%;
+    max-width: 50%;
     height: auto;
     /* max-width: 90%;
     max-height: 90%; */
