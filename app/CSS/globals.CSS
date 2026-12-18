@@ -100,6 +100,14 @@ body {
         color: var(--spring-wood);
     }
 
+    div.modal {
+        background-color: rgba(0, 0, 0, 0.8);
+    }
+
+    span.close {
+        color: var(--spring-wood);
+    }
+
     /* about page colors */
     div.card {
         border: solid 1.5px var(--rosewood);
@@ -735,12 +743,11 @@ img.gallery-item:hover {
 .modal {
     display: none;
     position: fixed;
-    z-index: 1000;
+    z-index: 100;
     left: 0;
     top: 0;
     width: 100%;
     height: 100%;
-    background-color: rgba(0, 0, 0, 0.8);
     align-items: center;
     justify-content: center;
     transition: opacity 0.5s ease;
@@ -752,7 +759,7 @@ img.gallery-item:hover {
     height: auto;
     max-width: 90%;
     max-height: 90%;
-    border-radius: 5px;
+    border-radius: 0.125rem;
     overflow: hidden;
     animation: zoomIn 0.5s;
 }
@@ -761,6 +768,7 @@ img.gallery-item:hover {
     from {
         transform: scale(0.6);
     }
+
     to {
         transform: scale(1);
     }
@@ -774,10 +782,9 @@ img.gallery-item:hover {
 /* Close button */
 .close {
     position: absolute;
-    top: 10px;
-    right: 15px;
-    color: var(--spring-wood);
-    font-size: 35px;
+    top: 0.625rem;
+    right: 0.938rem;
+    font-size: 2.188rem;
     font-weight: bold;
     cursor: pointer;
     transition: transform 0.3s;
@@ -785,12 +792,12 @@ img.gallery-item:hover {
 
 @media screen and (max-width: 768px) {
     .gallery-item {
-        width: calc(50% - 20px);
+        width: calc(50% - 1.25rem);
     }
 }
 
 @media screen and (max-width: 480px) {
     .gallery-item {
-        width: calc(100% - 20px);
+        width: calc(100% - 1.25rem);
     }
 }
