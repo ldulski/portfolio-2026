@@ -672,6 +672,13 @@ div.flex-child-04 {
     padding-bottom: 2rem;
 }
 
+div.image-scroll-container {
+    padding: 1.25rem;
+    overflow-y: scroll;
+    max-height: 53.125rem;
+    border-radius: 1.25rem;
+}
+
 div.flex-child-05 {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
