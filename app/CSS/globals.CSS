@@ -761,7 +761,6 @@ img.gallery-item:hover {
     from {
         transform: scale(0.6);
     }
-
     to {
         transform: scale(1);
     }
