@@ -1,11 +1,198 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" style="scroll-behavior: smooth;">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Ballroom Scene</title>
+    <link rel="stylesheet" href="../app/CSS/globals.CSS">
+    <link rel="stylesheet" href="../app/CSS/variable.CSS">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <script src="../app/JS/script.JS" defer></script>
+    <script src="path/to/dist/feather.js"></script>
+    <script src="../app/JS/modal.js" defer></script>
 </head>
-<body>
-    
+<body >
+    <nav>
+        <a class="logo" href="../index.html"><img src="../app/images/crest-draft.png" alt="decorative image"></a>
+        <div class="nav-links">
+            <a href="#projects">Selected Works</a>
+            <a href="../pages/about.HTML">About Me</a>
+            <a href="../pages/contact.html">Contact</a>
+            <a href="../pages/accessibility.html">Accessibility Plan</a>
+            <div class="toggle"></div>
+            <div class="nav-social-icons">
+                <a href="https://github.com/ldulski" target="_blank"><i data-feather="github"></i></a>
+                <a href="https://www.linkedin.com/in/logan-dulski-a34032164/" target="_blank"><i data-feather="linkedin"></i></a>
+                <a href="https://www.instagram.com/loganstjohn.png/" target="_blank"><i data-feather="instagram"></i></a>
+            </div>
+        </div>
+        </div>
+    </nav>
+    <section class="flex-parent">
+        <div class="project-info-wrapper">
+            <p class="subheader-small">Project Overview</p>     
+            <div class="flex-child-01">
+                <div class="project-info">
+                    <h2>Ballroom Scene</h2>
+                    <p><b>Project Role(s): </b>Graphic Designer</p>
+                    <p><b>Year: </b>2026</p>
+                    <p class="subheader-large">A culture created BY and FOR trans Black and Latine people</p>
+                </div>
+                <div>
+                    <p id="project-description">As graphic designer and community member, I've had the honor and privilage to design promotional graphics for various ballroom houses in the United States and Europe. Ballroom is not only relevant in the context of 1970s Harlem, NYC, but in modern society as well. Being able to contribute to ballroom's historic legacy is a something I do not take lightly.</p>
+                </div>
+            </div>
+            <div class="flex-child-02">
+                <h3>007</h3>
+                <img src="../app/images/ballroom_007.JPG" alt="Logan, 007, walking in the European Runway category">
+                <p class="caption"></p>
+                <p>The Community & Connection Tarot started as a part of a creative professionals mentorship program — AIGA DC’s <a href="https://dc.aiga.org/programs-initiatives/mentoring/" target="_blank">SHINE Program</a> — in 2023. Our creator, Logan Dulski, was a mentee eager to combine their passion for print design with their years of tarot study. They wanted to collaborate with fellow artists, D.C. natives, transplants, and community leaders. All while highlighting the lesser-known community spaces or pieces of history that aren’t talked about enough right here in our nation’s capital.</p>
+            </div>
+            <div class="flex-child-03">
+                <blockquote>"Fortune telling at its best is <span class="standout-text">community care</span>, it's holding spiritual space and doing emotional labor, it's connecting with each other about the wildness of life; the trials, truamas, and triumphs that we all face; and slowing down to witness, validate, recieve messages, and consider the next steps forward.</blockquote>
+                <p class="quote-caption">— Jezmina Von Theile, co-host of Romanistan Podcast,<i> co-author of the Secrets of Romani Fortune Telling with Paulina Stevens, and featured writer in the Community & Connection Pocket Tarot Workbook</i></p>
+            </div>
+            <div class="flex-child-04">
+                <video controls controlsList="nodownload" muted>
+                    <source src="../app/videos/RITF-gameplay-underworld.mp4" type="video/mp4">
+                    <source src="../app/videos/RITF-gameplay-underworld.ogv" type="video/ogv">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+        <div class="project-image-gallery">
+            <h3>Image Gallery</h3>
+            <div class="flex-child-05">
+                <div>
+                    <img src="../app/images/RITF_Persephone_draft.png" alt="Persephone character art draft" class="gallery-item" onclick="openModal('modal1', 'Persephone character art draft')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF_Persephone_HUD.png" alt="Persephone HUD character art" class="gallery-item" onclick="openModal('modal2', 'Persephone HUD character art')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF_Daphne_draft.png" alt="Daphne character art draft" class="gallery-item" onclick="openModal('modal3', 'Daphne character art draft')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF_Daphne_HUD.png" alt="Daphne HUD character art" class="gallery-item" onclick="openModal('modal4', 'Daphne HUD character art')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF-cover.png" alt="Rotten is the Fruit in-game menu" class="gallery-item" onclick="openModal('modal5', 'Rotten is the Fruit in-game menu')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF-constellation-minigame-mockup.png" alt="In-game mini-game mockup" class="gallery-item" onclick="openModal('modal6', 'Constellation puzzle mini-game mockup')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF_UI_Dialogue_Mockup.png" alt="In-game dialog mockup" class="gallery-item" onclick="openModal('modal7', 'In-game dialog mockup')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF-UI_Journal_Mockup.png" alt="In-game journal mockup" class="gallery-item" onclick="openModal('modal8', 'In-game journal mockup')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF_TempleExterior.jpg" alt="Temple of Demeter exterior environment art" class="gallery-item" onclick="openModal('modal9', 'Temple of Demeter exterior environment art')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF_showcase_01.JPG" alt="Interactive Digital Media 2026 Showcase merch table laid with stickers, rose petals, confetti, and other promotional items" class="gallery-item" onclick="openModal('modal10', 'Interactive Digital Media 2026 Showcase merch table laid with stickers, rose petals, confetti, and other promotional items')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF_showcase_02.JPG" alt="Interactive Digital Media 2026 Showcase digtal table display" class="gallery-item" onclick="openModal('modal11', 'Interactive Digital Media 2026 Showcase digtal table display')">
+                </div>
+                <div>
+                    <img src="../app/images/RITF_showcase_03.JPG" alt="Interactive Digital Media 2026 Showcase case study display board" class="gallery-item" onclick="openModal('modal12', 'Interactive Digital Media 2026 Showcase case study display board')">
+                </div>
+            </div>
+            <!-- modal -->
+            <div class="modal-wrapper">
+                <div id="modal1" class="modal">
+                    <span class="close" onclick="closeModal('modal1')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF_Persephone_draft.png" alt="Persephone character art draft" class="modal-content">
+                    <div class="caption">
+                    </div>
+                </div>
+                <div id="modal2" class="modal">
+                    <span class="close" onclick="closeModal('modal2')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF_Persephone_HUD.png" alt="Persephone HUD character art" class="modal-content">
+                    <div class="modal-caption">
+                    </div>
+                </div>
+                <div id="modal3" class="modal">
+                    <span class="close" onclick="closeModal('modal3')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF_Daphne_draft.png" alt="Daphne character art draft" class="modal-content">
+                    <div class="modal-caption">
+                    </div>
+                </div>
+                <div id="modal4" class="modal">
+                    <span class="close" onclick="closeModal('modal4')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF_Daphne_HUD.png" alt="Daphne HUD character art" class="modal-content">
+                    <div class="modal-caption">
+                    </div>
+                </div>
+                <div id="modal5" class="modal">
+                    <span class="close" onclick="closeModal('modal5')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF-cover.png" alt="Rotten is the Fruit in-game menu" class="modal-content">
+                    <div class="modal-caption">
+                    </div>
+                </div>
+                <div id="modal6" class="modal">
+                    <span class="close" onclick="closeModal('modal6')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF-constellation-minigame-mockup.png" alt="In-game mini-game mockup" class="modal-content">
+                    <div class="modal-caption">
+                    </div>
+                </div>
+                <div id="modal7" class="modal">
+                    <span class="close" onclick="closeModal('modal7')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF_UI_Dialogue_Mockup.png" alt="In-game dialog mockup" class="modal-content">
+                    <div class="modal-caption">
+                    </div>
+                </div>
+                <div id="modal8" class="modal">
+                    <span class="close" onclick="closeModal('modal8')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF-UI_Journal_Mockup.png" alt="In-game journal mockup" class="modal-content">
+                    <div class="modal-caption">
+                    </div>
+                </div>
+                <div id="modal9" class="modal">
+                    <span class="close" onclick="closeModal('modal9')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF_TempleExterior.jpg" alt="Temple of Demeter exterior environment art" class="modal-content">
+                    <div class="modal-caption">
+                    </div>
+                </div>
+                <div id="modal10" class="modal">
+                    <span class="close" onclick="closeModal('modal10')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF_showcase_01.JPG" alt="Interactive Digital Media 2026 Showcase merch table laid with stickers, rose petals, confetti, and other promotional items" class="modal-content">
+                    <div class="modal-caption">
+                    </div>
+                </div>
+                <div id="modal11" class="modal">
+                    <span class="close" onclick="closeModal('modal11')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF_showcase_02.JPG" alt="Interactive Digital Media 2026 Showcase digtal table display" class="modal-content" onclick="openModal('modal11', 'Mockup11')">
+                    <div class="modal-caption">
+                    </div>
+                </div>
+                <div id="modal12" class="modal">
+                    <span class="close" onclick="closeModal('modal12')"><i data-feather="x-square"></i></span>
+                    <img src="../app/images/RITF_showcase_03.JPG" alt="Interactive Digital Media 2026 Showcase case study display board" class="modal-content">
+                    <div class="modal-caption">                    
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div>
+        <!-- anti-ai statement -->
+        <img id="portfolio-banner" src="../app/images/Portfolio_Banner.svg" alt="Medival banner illustration reading Human Made Designs. Fuck AI">
+    </div>
+    <footer>
+        <p class="small-text">2026 Logan St. John. All Rights reserved</p>
+        <ul class="nav-social-icons">
+            <li><a href="https://github.com/ldulski" target="_blank"><i data-feather="github"></i></a></li>
+            <li><a href="https://www.linkedin.com/in/logan-dulski-a34032164/" target="_blank"><i data-feather="linkedin"></i></a></li>
+            <li><a href="https://www.instagram.com/loganstjohn.png/" target="_blank"><i data-feather="instagram"></i></a></li>
+        </ul>
+        <a href="../pages/accessibility.html" class="small-text">Accessibility Plan</a>
+    </footer>
 </body>
+    <!-- loading icons script -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>feather.replace();</script>
 </html>

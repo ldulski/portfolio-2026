@@ -104,7 +104,7 @@ body {
         background-color: rgba(0, 0, 0, 0.8);
     }
 
-    .caption {
+    .modal-caption {
         background-color: magenta;
         color: var(--spring-wood);
     }
@@ -831,7 +831,7 @@ img.gallery-item:hover {
     opacity: 1;
 }
 
-.caption {
+.modal-caption {
     position: absolute;
     bottom: 1rem;
     width: 100%;
