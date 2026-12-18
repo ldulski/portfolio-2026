@@ -672,12 +672,12 @@ div.flex-child-03 img {
 }
 
 div.flex-child-04 {
-    display: flex;
-    flex-flow: column wrap;
+display: flex;
     padding-bottom: 2rem;
-    justify-content: center;
-    align-items: center;
-    width: 62.5rem;
+    justify-content: space-between;
+    gap: 2rem;
+    width: 84.375rem;
+    /* min-width: 67.5rem; */
 }
 
 div.image-scroll-text {
