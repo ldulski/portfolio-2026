@@ -755,10 +755,10 @@ img.gallery-item:hover {
 
 .modal-content {
     position: relative;
-    width: 90%;
+    max-width: 75%;
     height: auto;
-    max-width: 90%;
-    max-height: 90%;
+    /* max-width: 90%;
+    max-height: 90%; */
     border-radius: 0.125rem;
     overflow: hidden;
     animation: zoomIn 0.5s;
