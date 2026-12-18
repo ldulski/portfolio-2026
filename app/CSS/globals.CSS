@@ -105,7 +105,7 @@ body {
     }
 
     .caption {
-        background-color: rgba(0, 0, 0, 0.8);
+        background-color: magenta;
         color: var(--spring-wood);
     }
 
@@ -681,7 +681,7 @@ div.flex-child-04 {
     align-items: center;
 }
 
-div.image-scroll-text{
+div.image-scroll-text {
     max-width: 31.25rem;
 }
 
