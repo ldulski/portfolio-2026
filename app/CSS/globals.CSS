@@ -255,6 +255,14 @@ p.caption {
     line-height: 1.25rem;
 }
 
+blockquote {
+    font-family: var(--font-headers);
+    font-size: var(--h4);
+    font-weight: 600;
+    padding-left: 1rem;
+    border-left: 0.25rem solid var(--olive-green);
+}
+
 a {
     font-family: var(--font-body);
     font-size: var(--body);
