@@ -106,7 +106,7 @@ body {
     }
 
     .modal-caption {
-        background-color: rgba(0, 0, 0, 0.8);
+        background-color: rgba(0, 0, 0, 0.2);
         color: var(--spring-wood);
         box-shadow: inset 0px -14px 12px -12px rgba(99, 99, 99, 0.2);
     }
