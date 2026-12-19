@@ -126,9 +126,14 @@ body {
         border: 0.125rem solid var(--rosewood);
     }
 
-    /* article.accessibility-wrapper div {
+    div.accessibility-01,
+    div.accessibility-02,
+    div.accessibility-03,
+    div.accessibility-04,
+    div.accessibility-05,
+    div.accessibility-06 {
         border-bottom: 0.125rem solid var(--rosewood);
-    } */
+    }
 
     table,
     tbody {
@@ -678,7 +683,16 @@ tr {
     margin: 0;
 }
 
-/* table#color-scheme */
+table#color-scheme {
+    max-width: 50%;
+    height: auto;
+}
+
+table#color-scheme td {
+    max-width: 31.25rem;
+    max-height: 31.25rem;
+}
+
 /* individual project page styles */
 section.flex-parent {
     display: flex;
