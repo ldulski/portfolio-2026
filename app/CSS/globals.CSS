@@ -79,7 +79,7 @@ body {
 
     footer {
         background-color: transparent;
-        box-shadow: inset 0px 14px 12px -12px rgba(99, 99, 99, 0.2);
+        /* box-shadow: inset 0px 14px 12px -12px rgba(99, 99, 99, 0.2); */
     }
 
     /* project section colors */
