@@ -126,17 +126,18 @@ body {
         border: 0.125rem solid var(--rosewood);
     }
 
-    div.accessibility-01,
-    div.accessibility-02,
-    div.accessibility-03,
-    div.accessibility-04,
-    div.accessibility-05,
-    div.accessibility-06 {
+    div#accessibility-01,
+    div#accessibility-02,
+    div#accessibility-03,
+    div#accessibility-04,
+    div#accessibility-05,
+    div#accessibility-06 {
         border-bottom: 0.125rem solid var(--rosewood);
     }
 
     table,
     tbody {
+        border-collapse: collapse;
         border: 0.125rem solid var(--rosewood);
     }
 
@@ -266,25 +267,27 @@ h2 {
 h3 {
     font-family: var(--font-headers);
     font-size: var(--h3);
-    line-height: 1.75rem;
+    margin-bottom: 0.625rem;
 }
 
 h4 {
     font-family: var(--font-headers);
     font-size: var(--h4);
-    line-height: 1.75rem;
+    margin-bottom: 0.625rem;
 }
 
 h5 {
     font-family: var(--font-headers);
     font-size: var(--h5);
-    line-height: 1.75rem;
+    margin-bottom: 0.625rem;
+
 }
 
 h6 {
     font-family: var(--font-headers);
     font-size: var(--h6);
     line-height: 1.75rem;
+    margin-bottom: 0.625rem;
 }
 
 p {
@@ -688,8 +691,9 @@ tr {
 }
 
 table#color-scheme {
-    max-width: 50%;
+    max-width: 100%;
     height: auto;
+    border-collapse: collapse;
 }
 
 td#white-rosewood,
@@ -698,8 +702,8 @@ td#white-cherry,
 td#rosewood-white,
 td#rosewood-olive,
 td#rosewood-babyblue {
-    max-width: 31.25rem;
-    max-height: 31.25rem;
+    max-width: 46.875rem;
+    max-height: 46.875rem;
 }
 
 /* individual project page styles */
