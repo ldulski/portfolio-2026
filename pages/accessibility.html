@@ -37,7 +37,7 @@
             <a href="#accessibility-05">Visual Media & Audio</a>
             <a href="#accessibility-06">Stance on AI</a>
         </aside>
-        <article>
+        <article class="accessibility-wrapper">
             <div id="accessibility-01">
                 <div>
                     <h3>Making the Web More Accessible</h3>
@@ -47,7 +47,6 @@
                     <p>Curious about my design process? Read my Accessibility Plan and if you have any comments or feedback while exploring my portfolio use the <b><a href="../index.html#contact"></b>contact form</a> to share your thoughts.</p>
                 </div>
             </div>
-            <hr>
             <div id="accessibility-02">
                 <h3>General Standards</h3>
                 <table>
@@ -81,7 +80,6 @@
                 <p><b>Container Scaling: </b>The layout containers will employ flexible widths (such as percentages or max-width) to eliminate horizontal scrolling on smaller screens while also maintaining balanced and neoclassical symmetry on wider screens.</p>
                 <p><b>Touch Targets: </b>On mobile devices, all interactive elements (links, buttons, map markers) will have a minimum touch target size of 44x44 pixels to serve users with limited fine motor control.</p>
             </div>
-            <hr>
             <div id="accessibility-04">
                 <h3>Color & Typography</h3>
                 <h4>Text Size Specifications:</h4>
@@ -174,14 +172,23 @@
                 </table>
                 <h4>Color Scheme:</h4>
                 <p>The website supports a Light Mode (Default) and a Dark Mode (thematic), and both color schemes are tested for WCAG 2.1 Level AA contrast guidelines, requiring a minimum contrast ratio of 4.5:1 for normal text and 3:1 for large text.</p>
+                <h5>Color Combinations in Use</h5>
+                <table id="color-scheme">
+                    <tbody>
+                        <td id="white-rosewood"><p class="subheader-large">Aa</p></td>
+                        <td id="white-black"><p class="subheader-large">Aa</p></td>
+                        <td id="white-cherry"><p class="subheader-large">Aa</p></td>
+                        <td id="rosewood-white"><p class="subheader-large">Aa</p></td>
+                        <td id="rosewood-olive"><p class="subheader-large">Aa</p></td>
+                        <td id="rosewood-babyblue"><p class="subheader-large">Aa</p></td>
+                    </tbody>
+                </table>
             </div>
-            <hr>
             <div id="accessibility-05">
                 <h3>Visual Media & Audio</h3>
                 <p>All visual media and content will have alt tags.</p>
                 <p>To feature my work and experience as a sound designer, the website will include audio clips, which will not be set to “autoplay” to respect user autonomy and prevent disruption to screen readers. Each audio element has been paired with a full text transcript and captions where applicable, so that users with hearing impairments can also participate fully in the literary content.</p>
             </div>
-            <hr>
             <div id="accessibility-06">
                 <h3>Stance on AI</h3>
                 <p>It's dumb and using it is lame.</p>
@@ -190,7 +197,7 @@
     </section>
     <div>
         <!-- anti-ai statement -->
-        <img id="portfolio-banner" src="../portfolio-2026/app/images/Portfolio_Banner.svg" alt="Medival banner illustration reading Human Made Designs. Fuck AI">
+        <img id="portfolio-banner" src="../app/images/Portfolio_Banner.svg" alt="Medival banner illustration reading Human Made Designs. Fuck AI">
     </div>
     <footer>
         <p class="small-text">2026 Logan St. John. All Rights reserved</p>

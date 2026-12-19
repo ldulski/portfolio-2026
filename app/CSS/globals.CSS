@@ -126,6 +126,10 @@ body {
         border: 0.125rem solid var(--rosewood);
     }
 
+    article.accessibility-wrapper div {
+        border-bottom: 0.125rem solid var(--rosewood);
+    }
+
     table,
     tbody {
         border: 0.125rem solid var(--rosewood);
@@ -141,6 +145,26 @@ body {
     td {
         border: 0.125rem solid var(--rosewood);
     }
+
+    table#color-scheme {
+        background-color: var(--spring-wood-low);
+    }
+
+    table#color-scheme tbody {
+        border-color: transparent;
+    }
+
+    td#white-rosewood {}
+
+    td#white-black {}
+
+    td#white-cherry {}
+
+    td#rosewood-white {}
+
+    td#rosewood-olive {}
+
+    td#rosewood-babyblue {}
 
     /* individual project pages */
     div.flex-child-01,
@@ -632,6 +656,7 @@ td {
     text-align: left;
 }
 
+/* table#color-scheme */
 /* individual project page styles */
 section.flex-parent {
     display: flex;
