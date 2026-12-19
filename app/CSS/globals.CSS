@@ -682,7 +682,7 @@ div#accessibility-04,
 div#accessibility-05,
 div#accessibility-06 {
     width: 46.875rem;
-    padding-bottom: 2rem;
+    margin-bottom: 2rem;
 }
 
 table {
