@@ -126,9 +126,9 @@ body {
         border: 0.125rem solid var(--rosewood);
     }
 
-    article.accessibility-wrapper div {
+    /* article.accessibility-wrapper div {
         border-bottom: 0.125rem solid var(--rosewood);
-    }
+    } */
 
     table,
     tbody {
