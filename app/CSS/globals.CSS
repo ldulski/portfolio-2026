@@ -218,7 +218,6 @@ h2 {
 h3 {
     font-family: var(--font-headers);
     font-size: var(--h3);
-    font-weight: ;
 }
 
 h4 {
@@ -620,14 +619,6 @@ section.accessibility-section article {
     border-radius: 1.25rem;
 }
 
-#accessibility-01,
-#accessibility-02,
-#accessibility-03,
-#accessibility-04,
-#accessibility-05,
-#accessibility-06 {
-    margin-bottom: 1rem;
-}
 
 td {
     padding: 1.25rem;
