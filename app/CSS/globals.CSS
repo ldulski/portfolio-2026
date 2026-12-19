@@ -682,14 +682,14 @@ div#accessibility-04,
 div#accessibility-05,
 div#accessibility-06 {
     width: 62.5rem;
-    margin-bottom: 2rem;
+    padding-bottom: 2rem;
 }
 
 table {
     width: 100%;
     height: 45%;
     empty-cells: hide;
-    margin-top: 1rem;
+    margin: 1rem 0;
     padding: 0;
 }
 
