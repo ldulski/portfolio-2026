@@ -675,9 +675,18 @@ section.accessibility-section article {
     border-radius: 1.25rem;
 }
 
+div#accessibility-01,
+div#accessibility-02,
+div#accessibility-03,
+div#accessibility-04,
+div#accessibility-05,
+div#accessibility-06 {
+    width: 46.875rem;
+}
+
 table {
-    width: 50%;
-    height: 50%;
+    width: 75%;
+    height: 45%;
     empty-cells: hide;
     margin-top: 1rem;
     padding: 0;
