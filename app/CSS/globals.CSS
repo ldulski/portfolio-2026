@@ -266,21 +266,25 @@ h2 {
 h3 {
     font-family: var(--font-headers);
     font-size: var(--h3);
+    line-height: 1.75rem;
 }
 
 h4 {
     font-family: var(--font-headers);
     font-size: var(--h4);
+    line-height: 1.75rem;
 }
 
 h5 {
     font-family: var(--font-headers);
     font-size: var(--h5);
+    line-height: 1.75rem;
 }
 
 h6 {
     font-family: var(--font-headers);
     font-size: var(--h6);
+    line-height: 1.75rem;
 }
 
 p {
@@ -677,7 +681,7 @@ table {
 
 td,
 tr {
-    padding: 1.25rem;
+    padding: 0.625rem 1rem;
     vertical-align: top;
     text-align: left;
     margin: 0;
@@ -688,7 +692,12 @@ table#color-scheme {
     height: auto;
 }
 
-table#color-scheme td {
+td#white-rosewood,
+td#white-black,
+td#white-cherry,
+td#rosewood-white,
+td#rosewood-olive,
+td#rosewood-babyblue {
     max-width: 31.25rem;
     max-height: 31.25rem;
 }
