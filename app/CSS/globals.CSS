@@ -660,9 +660,9 @@ section.accessibility-section aside {
     max-width: 31.25rem;
 }
 
-article div {
+/* article div {
     padding: 1.25rem;
-}
+} */
 
 section.accessibility-section article {
     display: flex;
@@ -670,13 +670,14 @@ section.accessibility-section article {
     gap: 2rem;
     padding: 1.25rem;
     overflow-y: scroll;
-    max-height: 53.125rem;
+    max-width: 75rem;
+    max-height: 31.25rem;
     border-radius: 1.25rem;
 }
 
 table {
-    width: 100%;
-    height: 100%;
+    width: 500%;
+    height: 500%;
     empty-cells: hide;
     margin-top: 1rem;
     padding: 0;
