@@ -154,17 +154,35 @@ body {
         border-color: transparent;
     }
 
-    td#white-rosewood {}
+    td#white-rosewood {
+        background-color: var(--spring-wood);
+        color: var(--rosewood)
+    }
 
-    td#white-black {}
+    td#white-black {
+        background-color: var(--spring-wood);
+        color: var(--jet-black)
+    }
 
-    td#white-cherry {}
+    td#white-cherry {
+        background-color: var(--spring-wood);
+        color: var(--cherry)
+    }
 
-    td#rosewood-white {}
+    td#rosewood-white {
+        background-color: var(--rosewood);
+        color: var(--spring-wood)
+    }
 
-    td#rosewood-olive {}
+    td#rosewood-olive {
+        background-color: var(--rosewood);
+        color: var(--olive-green)
+    }
 
-    td#rosewood-babyblue {}
+    td#rosewood-babyblue {
+        background-color: var(--rosewood);
+        color: var(--baby-blue)
+    }
 
     /* individual project pages */
     div.flex-child-01,
