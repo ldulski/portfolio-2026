@@ -623,10 +623,13 @@ section.accessibility-section article {
 table {
     width: 100%;
     height: 100%;
+    empty-cells: hide;
 }
 
 td {
     padding: 1.25rem;
+    vertical-align: top;
+    text-align: left;
 }
 
 /* individual project page styles */
