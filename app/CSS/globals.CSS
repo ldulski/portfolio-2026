@@ -676,8 +676,8 @@ section.accessibility-section article {
 }
 
 table {
-    width: 500%;
-    height: 500%;
+    width: 50%;
+    height: 50%;
     empty-cells: hide;
     margin-top: 1rem;
     padding: 0;
