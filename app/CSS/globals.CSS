@@ -683,6 +683,7 @@ table {
     padding: 0;
 }
 
+th,
 td,
 tr {
     padding: 0.625rem 1rem;
