@@ -42,6 +42,7 @@
     --h6: 1.414rem;
     --body: 1rem;
     --subheader: 1.999rem;
+    --caption: 1rem;
     --small: 0.707rem;
     --button: 1.333rem;
     --nav: 1.333rem;
@@ -113,12 +114,12 @@ html {
         --h3: 1.8rem;
         --h4: 1.3rem;
         --h5: 1.1rem;
-        --h6: 0.9rem;
-        --body: 0.9rem;
-        --subheader: 1.1rem;
-        --small: 0.7rem;
+        --h6: 1rem;
+        --body: 1rem;
+        --subheader: 1.3rem;
+        --small: 0.8rem;
         --button: 1rem;
-        --nav: 0.8rem;
+        --nav: 1.3rem;
         --tag: 0.8rem;
 
     }
