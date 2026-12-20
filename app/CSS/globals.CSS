@@ -679,15 +679,15 @@ div.bio {
 
 div.about-gallery {
     display: grid;
-    max-width: 28.125rem;
+    max-width: 21.875rem;
 }
 
 /* number of images*/
 div.about-gallery {
-    --d: 10s;
+    --d: 15s;
     /* duration */
     display: grid;
-    width: 28.125rem;
+    width: 21.875rem;
 }
 
 div.about-gallery>img {
@@ -696,7 +696,7 @@ div.about-gallery>img {
     aspect-ratio: 1;
     object-fit: cover;
     border: 0.625rem solid var(--pure-white);
-    box-shadow: 0 0 4px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 0.313rem rgba(0, 0, 0, 0.5);
     z-index: 2;
     animation: slide var(--d) infinite, z-order var(--d) infinite steps(1);
 }
