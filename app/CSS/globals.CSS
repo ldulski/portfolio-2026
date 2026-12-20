@@ -561,7 +561,7 @@ p.quote-caption {
 }
 
 div#quote {
-    font-size: var(--subheader);
+    font-size: var(--caption);
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.2em;
