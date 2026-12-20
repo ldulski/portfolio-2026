@@ -697,6 +697,16 @@ div.about-gallery>img:nth-child(5) {
     --r: -13deg;
 }
 
+div.about-gallery>img:nth-child(6) {
+    animation-delay: calc(-0.8 * var(--d));
+    --r: 15deg;
+}
+
+div.about-gallery>img:nth-child(7) {
+    animation-delay: calc(-0.8 * var(--d));
+    --r: 5deg;
+}
+
 @keyframes slide {
     10% {
         transform: translateX(120%) rotate(var(--r));
