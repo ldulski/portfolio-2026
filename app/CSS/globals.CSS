@@ -698,12 +698,12 @@ div.about-gallery>img:nth-child(5) {
 }
 
 div.about-gallery>img:nth-child(6) {
-    animation-delay: calc(-0.8 * var(--d));
+    animation-delay: calc(-0.10 * var(--d));
     --r: 15deg;
 }
 
 div.about-gallery>img:nth-child(7) {
-    animation-delay: calc(-0.8 * var(--d));
+    animation-delay: calc(-0.12 * var(--d));
     --r: 5deg;
 }
 
@@ -741,6 +741,12 @@ div.about-gallery>img:nth-child(7) {
     90% {
         z-index: 2;
     }
+}
+
+div.about-info {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-around;
 }
 
 /* accessibility page */
