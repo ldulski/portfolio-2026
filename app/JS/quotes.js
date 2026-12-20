@@ -1,4 +1,4 @@
-console.assert.log('how did you get here?');
+console.log('how did you get here?');
 
 // quote array begins here
 const quotes = [
