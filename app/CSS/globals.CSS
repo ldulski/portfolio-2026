@@ -643,7 +643,19 @@ img#portfolio-banner {
     position: relative;
 }
 
-
+/* about me section */
+div.about-gallery  {
+  display: grid;
+  width: 220px; /* controls the size */
+}
+div.gallery > img {
+  grid-area: 1 / 1;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 10px solid #f2f2f2;
+  box-shadow: 0 0 4px #0007;
+}
 
 /* accessibility page */
 section.accessibility-section {
@@ -660,9 +672,6 @@ section.accessibility-section aside {
     max-width: 31.25rem;
 }
 
-/* article div {
-    padding: 1.25rem;
-} */
 
 section.accessibility-section article {
     display: flex;
