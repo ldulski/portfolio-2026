@@ -326,6 +326,10 @@ p.quote-caption {
     line-height: 1.25rem;
 }
 
+div#quote {
+    font-size: var(--caption);
+}
+
 
 blockquote {
     font-family: var(--font-headers);
@@ -648,21 +652,14 @@ div.about-header {
     display: flex;
     flex-flow: row nowrap;
     justify-content: space-between;
+    align-items: center;
     margin-bottom: 4rem;
 }
 
 /* quote styles */
-div#quote {
-    margin: 16px 0px;
-    padding: 14px 16px;
-    font-size: var(--caption);
-}
 
 .quote-position {
-    position: absolute;
     z-index: 2;
-    width: 25%;
-    left: 84.375rem;
 }
 
 div.bio {
