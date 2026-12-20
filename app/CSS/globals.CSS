@@ -780,6 +780,9 @@ div.about-info {
     display: flex;
     flex-flow: row nowrap;
     justify-content: space-around;
+    gap: 2rem;
+    margin: 1rem 0rem;
+    padding: 1rem 0rem;
 }
 
 /* accessibility page */
