@@ -246,9 +246,243 @@ body {
 
 }
 
-/* body.darkmode{
+body.darkmode {
+    background: #4F0208;
+    background: linear-gradient(180deg, rgba(79, 2, 8, 0.45) 0%, rgba(79, 2, 8, 0) 50%, rgba(201, 227, 248, 1) 100%);
+    color: var(--darkmode-text);
 
-} */
+    /* global color stylings */
+    section.section-divider {
+        border-top: 0.125rem solid var(--rosewood);
+    }
+
+    a {
+        color: var(--darkmode-text);
+    }
+
+    a:hover {
+        color: var(--cherry);
+
+    }
+
+    a.link-inverted {
+        color: var(--spring-wood);
+    }
+
+    a.btn-primary {
+        background-color: transparent;
+        border: 0.125rem solid var(--rosewood);
+        color: var(--rosewood);
+    }
+
+    a.btn-primary:hover {
+        background-color: var(--rosewood);
+        border: 0.125rem solid var(--rosewood);
+        color: var(--spring-wood);
+    }
+
+    div.toggle {
+        background-color: var(--rosewood);
+        border: 2px solid var(--rosewood);
+    }
+
+    div.toggle::before {
+        background-color: var(--spring-wood);
+    }
+
+    div.toggle.active::before {
+        background-color: var(--spring-wood);
+        color: var(--rosewood);
+    }
+
+    button#returnBtn {
+        background-color: var(--olive-green);
+        color: var(--spring-wood);
+    }
+
+    button#returnBtn:hover {
+        background-color: var(--rosewood);
+    }
+
+    hr {
+        border: 0.125rem solid var(--rosewood);
+    }
+
+    /* nav + footer colors */
+    nav {
+        background-color: var(--spring-wood);
+        opacity: 1;
+        box-shadow: inset 0px -14px 12px -12px rgba(99, 99, 99, 0.2);
+    }
+
+    footer {
+        background-color: transparent;
+        /* box-shadow: inset 0px 14px 12px -12px rgba(99, 99, 99, 0.2); */
+    }
+
+    /* project section colors */
+
+    div.project-card {
+        background-color: var(--spring-wood-low);
+        color: var(--darkmode-text);
+        box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    }
+
+    div.project-card:hover {
+        background-color: var(--spring-wood);
+        color: var(--darkmode-text);
+
+    }
+
+    a.project-tags {
+        background-color: var(--rosewood);
+        color: var(--spring-wood);
+    }
+
+    div.modal {
+        background-color: rgba(0, 0, 0, 0.8);
+    }
+
+    .modal-caption {
+        background-color: rgba(0, 0, 0, 0.2);
+        color: var(--spring-wood);
+        box-shadow: inset 0px -14px 12px -12px rgba(99, 99, 99, 0.8);
+    }
+
+    span.close {
+        color: var(--spring-wood);
+    }
+
+    /* about page colors */
+    div.card {
+        border: solid 1.5px var(--rosewood);
+    }
+
+    /* accessibility page colors */
+
+    section.accessibility-section article {
+        border: 0.125rem solid var(--rosewood);
+    }
+
+    div#accessibility-01,
+    div#accessibility-02,
+    div#accessibility-03,
+    div#accessibility-04,
+    div#accessibility-05,
+    div#accessibility-06 {
+        border-bottom: 0.125rem solid var(--rosewood);
+    }
+
+    table,
+    tbody {
+        border-collapse: collapse;
+        border: 0.125rem solid var(--rosewood);
+    }
+
+    th {
+        background-color: var(--rosewood);
+        color: var(--spring-wood);
+        border: 0.125rem solid var(--rosewood);
+    }
+
+    tr,
+    td {
+        border: 0.125rem solid var(--rosewood);
+    }
+
+    table#color-scheme {
+        background-color: var(--spring-wood-low);
+    }
+
+    table#color-scheme tbody {
+        border-color: transparent;
+    }
+
+    td#white-rosewood {
+        background-color: var(--spring-wood);
+        color: var(--rosewood)
+    }
+
+    td#white-black {
+        background-color: var(--spring-wood);
+        color: var(--jet-black)
+    }
+
+    td#white-cherry {
+        background-color: var(--spring-wood);
+        color: var(--cherry)
+    }
+
+    td#rosewood-white {
+        background-color: var(--rosewood);
+        color: var(--spring-wood)
+    }
+
+    td#rosewood-olive {
+        background-color: var(--rosewood);
+        color: var(--olive-green)
+    }
+
+    td#rosewood-babyblue {
+        background-color: var(--rosewood);
+        color: var(--baby-blue)
+    }
+
+    /* individual project pages */
+    div.flex-child-01,
+    div.flex-child-04 {
+        border-bottom: 0.125rem solid var(--rosewood);
+    }
+
+    audio {
+        /* Our classical border treatment */
+        border: 1.5px solid var(--baby-blue);
+        border-radius: 0;
+        background-color: var(--baby-blue);
+        /* Smooth colour transitions for dark mode */
+        transition: border-color 0.25s ease, background-color 0.25s ease;
+    }
+
+    audio::-webkit-media-controls-panel {
+        background-color: var(--baby-blue);
+    }
+
+    audio::-webkit-media-controls-play-button {
+        background-color: var(--spring-wood);
+        filter: invert(1);
+        transition: background-color 0.2s ease;
+    }
+
+    audio::-webkit-media-controls-play-button:hover {
+        background-color: var(--spring-wood);
+        filter: none;
+    }
+
+    audio::-webkit-media-controls-timeline {
+        background-color: var(--baby-blue);
+        accent-color: var(--rosewood);
+    }
+
+    audio::-webkit-media-controls-volume-slider {
+        background-color: var(--spring-wood-low);
+        accent-color: var(--rosewood);
+    }
+
+    audio::-webkit-media-controls-current-time-display {
+        color: var(--rosewood);
+    }
+
+    audio::-webkit-media-controls-time-remaining-display {
+        color: var(--rosewood);
+    }
+
+    /* ── Mute button ── */
+    audio::-webkit-media-controls-mute-button {
+        background-color: transparent;
+        filter: invert(20%) sepia(30%) saturate(500%) hue-rotate(185deg);
+    }
+
+}
 
 
 /* global type */
