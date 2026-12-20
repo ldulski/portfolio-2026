@@ -673,6 +673,10 @@ div#quote {
     top: 87px; */
 }
 
+div.bio {
+    max-width: 31.25rem;
+}
+
 div.about-gallery {
     display: grid;
     max-width: 28.125rem;
