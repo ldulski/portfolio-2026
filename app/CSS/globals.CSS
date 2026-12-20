@@ -648,6 +648,7 @@ div.about-header {
     display: flex;
     flex-flow: row nowrap;
     justify-content: space-between;
+    margin-bottom: 4rem;
 }
 
 /* quote styles */
@@ -661,7 +662,7 @@ div#quote {
     position: absolute;
     z-index: 2;
     width: 25%;
-    left: 1015px;
+    left: 84.375rem;
 }
 
 div.bio {
@@ -772,8 +773,8 @@ div.about-info {
     flex-flow: row nowrap;
     justify-content: space-between;
     gap: 2rem;
-    margin: 1rem 0rem;
-    padding: 1rem 0rem;
+    margin: 2rem 0rem;
+    padding: 2rem 0rem;
 }
 
 /* accessibility page */
