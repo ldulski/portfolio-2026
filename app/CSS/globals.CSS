@@ -244,10 +244,6 @@ body {
         filter: invert(20%) sepia(30%) saturate(500%) hue-rotate(185deg);
     }
 
-    .radial-gradient-L {
-        background: radial-gradient(ellipse at top left, rgba(197, 34, 51, 1) 5%, rgba(244, 239, 230, 0) 50%);
-        overflow: visible;
-    }
 
 }
 
@@ -535,9 +531,6 @@ p {
     line-height: 1.75rem;
 }
 
-p.body-centered {
-    text-align: center;
-}
 
 p.subheader-large {
     font-family: var(--font-body);
