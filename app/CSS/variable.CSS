@@ -1,12 +1,5 @@
 @import '../CSS/globals.CSS';
-@import url('https://fonts.googleapis.com/css2?family=Sofia+Sans+Semi+Condensed:ital,wght@0,1..1000;1,1..1000&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
-
-/* @font-face {
-    font-family: "Lovers Hand";
-    src: url(../fonts/TheLover’sHand-Regular.otf);
-    src: url(../fonts/TheLover’sHand-Regular.ttf);
-} */
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Overpass:ital,wght@0,100..900;1,100..900&display=swap');
 
 
 :root {
@@ -47,8 +40,8 @@
     --button: 1.333rem;
     --nav: 1.333rem;
 
-    --font-headers: "Instrument Serif", serif;
-    --font-body: "Sofia Sans Semi Condensed", sans-serif;
+    --font-headers: "Alegreya", serif;
+    --font-body: "Overpass", sans-serif;
 }
 
 html {
