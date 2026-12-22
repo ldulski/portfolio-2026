@@ -606,6 +606,13 @@ li {
     margin-top: 1.25rem;
 }
 
+label {
+    font-family: var(--font-body);
+    font-size: var(--nav);
+    font-weight: 500;
+    line-height: 1.25rem;
+}
+
 
 /* ── Current time display ── */
 audio::-webkit-media-controls-current-time-display {
@@ -1016,6 +1023,7 @@ div.about-info {
 
 section.contact {
     display: flex;
+    gap: 2rem;
 }
 
 section.contact aside {
@@ -1037,6 +1045,31 @@ div.contact-wrapper-02 {
     justify-content: flex-end;
 
 }
+
+input[type=text],
+input[type=email] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    border-radius: 15px;
+}
+
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    resize: vertical;
+    border-radius: 15px;
+}
+
 
 /* accessibility page */
 section.accessibility-section {
