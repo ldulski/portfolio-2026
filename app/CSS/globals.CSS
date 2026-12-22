@@ -1012,6 +1012,28 @@ div.about-info {
     padding: 2rem 0rem;
 }
 
+/* contact section */
+
+section.contact {
+    display: flex;
+}
+
+section.contact aside {
+    max-width: 28.125rem;
+}
+
+div.contact-wrapper-01 {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+}
+
+div.contact-wrapper-02 {
+    display: flex;
+    justify-content: flex-end;
+
+}
+
 /* accessibility page */
 section.accessibility-section {
     display: flex;
