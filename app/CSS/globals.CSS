@@ -922,7 +922,6 @@ div.about-gallery>img {
     aspect-ratio: 1;
     object-fit: cover;
     border: 0.625rem solid var(--pure-white);
-    border-width: thin medium thick;
     box-shadow: 0 0 0.313rem rgba(0, 0, 0, 0.5);
     z-index: 2;
     animation: slide var(--d) infinite, z-order var(--d) infinite steps(1);
