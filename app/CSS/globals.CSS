@@ -1020,6 +1020,10 @@ section.contact {
 
 section.contact aside {
     max-width: 28.125rem;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
 }
 
 div.contact-wrapper-01 {
