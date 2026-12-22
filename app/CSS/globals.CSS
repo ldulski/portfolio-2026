@@ -1027,6 +1027,8 @@ section.contact {
 }
 
 section.contact aside {
+    background: #C9E3F8;
+    background: radial-gradient(circle,rgba(201, 227, 248, 1) 3%, rgba(244, 239, 230, 0) 25%);
     max-width: 28.125rem;
     display: flex;
     flex-flow: column wrap;
