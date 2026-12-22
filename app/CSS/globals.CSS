@@ -1033,7 +1033,7 @@ div.about-info {
 
 /* contact section */
 
-section.contact {
+div.contact {
     display: flex;
     gap: 2rem;
 }
