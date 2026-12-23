@@ -861,6 +861,7 @@ select#project-type {
     margin-top: 0.313rem;
     margin-bottom: 1rem;
     border-radius: 2rem;
+    caret-color: var(--rosewood);
 }
 
 textarea {
@@ -874,6 +875,7 @@ textarea {
     margin-bottom: 1rem;
     border-radius: 2rem;
     resize: vertical;
+    caret-color: var(--rosewood);
 }
 
 input.btn-primary {
@@ -896,7 +898,7 @@ select {
     /* For Firefox */
     width: 100%;
     padding: 10px 35px 10px 10px;
-    font-size: 16px;
+    font-size: var(--body);
     border: 1px solid #ccc;
     border-radius: 4px;
     background-color: #fff;
@@ -906,6 +908,12 @@ select {
     background-size: 20px;
     cursor: pointer;
 }
+
+input::placeholder {
+    font-family: var(--font-body);
+    font-size: var(--body);
+}
+
 
 
 /* accessibility page */
