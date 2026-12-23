@@ -9,8 +9,8 @@
 }
 
 body {
-    background: var(--spring-wood);
-    background: var(--lightmode-gradient);
+    background: #EDEBDD;
+    background: linear-gradient(180deg, rgba(237, 235, 221, 0) 55%, rgba(186, 215, 151, 1) 100%);
     color: var(--lightmode-text);
 
     /* global color stylings */
@@ -278,7 +278,8 @@ body {
 }
 
 body.darkmode {
-    background-color: var(--darkmode-bg);
+    background: #1B1717;
+    background: linear-gradient(180deg, rgba(27, 23, 23, 0) 55%, rgba(237, 235, 221, 1) 100%);
     color: var(--darkmode-text);
 }
 
@@ -954,7 +955,7 @@ table#color-scheme {
     border-collapse: collapse;
 }
 
-table#color-scheme td{
+table#color-scheme td {
     max-width: 46.875rem;
     max-height: 46.875rem;
     padding: 1rem;
