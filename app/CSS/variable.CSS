@@ -6,13 +6,12 @@
     /* base colors */
     --pure-black: #000;
     --pure-white: #ffff;
-    --jet-black: #180808;
-    --spring-wood: #F4EFE6;
-    --spring-wood-low: rgba(244, 239, 230, 0.75);
-    --rosewood: #4f0208;
-    --cherry: #C52233;
-    --olive-green: #9EBC63;
-    --baby-blue: #c9e3f8;
+    --jet-black: #1B1717;
+    --spring-wood: #EDEBDD;
+    --spring-wood-low: rgba(237, 235, 221, 0.75);
+    --rosewood: #630000;
+    --cherry: #810100;
+    --matcha: #BAD797;
 
     /* light mode colors */
     --lightmode-bg: var(--spring-wood);
@@ -22,9 +21,9 @@
 
     /* dark mode colors */
 
-    --darkmode-bg: var(--rosewood);
+    --darkmode-bg: var(--jet-black);
     --darkmode-text: var(--spring-wood);
-    --darkmode-accent: var(--baby-blue);
+    --darkmode-accent: var(--matcha);
 
     /* typography */
     --h1: 7.993rem;
