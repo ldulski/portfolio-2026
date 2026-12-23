@@ -31,13 +31,15 @@ body {
         color: var(--spring-wood);
     }
 
-    a.btn-primary {
+    a.btn-primary,
+    input.btn-primary {
         background-color: transparent;
         border: 0.125rem solid var(--rosewood);
         color: var(--rosewood);
     }
 
-    a.btn-primary:hover {
+    a.btn-primary:hover,
+    input.btn-primary {
         background-color: var(--rosewood);
         border: 0.125rem solid var(--rosewood);
         color: var(--spring-wood);
@@ -872,6 +874,17 @@ textarea {
     margin-bottom: 1rem;
     border-radius: 2rem;
     resize: vertical;
+}
+
+input.btn-primary {
+    font-family: var(--font-body);
+    font-size: var(--button);
+    font-weight: 500;
+    text-align: center;
+    margin-top: 1rem;
+    padding: 0.625rem 1rem;
+    border-radius: 1.875rem;
+    width: 15.625rem;
 }
 
 select {
