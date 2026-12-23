@@ -10,7 +10,7 @@
 
 body {
     background: var(--spring-wood);
-    background: linear-gradient(180deg, rgba(244, 239, 230, 1) 0%, rgba(47, 14, 7, 0.5) 100%);
+    background: var(--lightmode-gradient);
     color: var(--lightmode-text);
 
     /* global color stylings */
@@ -954,12 +954,7 @@ table#color-scheme {
     border-collapse: collapse;
 }
 
-td#white-rosewood,
-td#white-black,
-td#white-cherry,
-td#rosewood-white,
-td#rosewood-olive,
-td#rosewood-babyblue {
+table#color-scheme td{
     max-width: 46.875rem;
     max-height: 46.875rem;
     padding: 1rem;
