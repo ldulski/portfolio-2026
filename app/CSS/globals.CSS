@@ -9,8 +9,8 @@
 }
 
 body {
-    background: #EDEBDD;
-    background: linear-gradient(180deg, rgba(237, 235, 221, 0) 55%, rgba(186, 215, 151, 1) 100%);
+    background: var(--spring-wood);
+    background: linear-gradient(180deg, rgba(237, 235, 221, 0.50) 55%, rgba(186, 215, 151, 1) 100%);
     color: var(--lightmode-text);
 
     /* global color stylings */
