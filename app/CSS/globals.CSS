@@ -524,16 +524,16 @@ section.hero-image {
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
+    min-height: 850px;
+    margin: 0;
+    padding: 32px;
 }
 
-div.hero-text{
+div.hero-text {
     position: absolute;
-    top: 50%;
-    left: 150%;
+    top: 25%;
+    left: 40%;
 }
-
-
-
 
 div.project-container {
     width: 84.375rem;
