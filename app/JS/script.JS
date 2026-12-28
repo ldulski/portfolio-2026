@@ -73,7 +73,7 @@ function showSlides(n) {
 
 
 // Make the ladybug element draggable:
-dragElement(document.getElementById("drag-me"));
+dragElement(document.getElementById("dragme"));
 
 function dragElement(elmnt) {
   var pos1 = 0, pos2 = 0, pos3 = 0, pos4 = 0;
