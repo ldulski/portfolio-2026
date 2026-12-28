@@ -535,7 +535,7 @@ a.btn-primary {
 
 /* project section */
 section.hero-image {
-    background-image: url(../images/Portfolio_Hero-03.png);
+    background-image: url(../images/Portfolio_Hero-04.png);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -550,19 +550,6 @@ div.hero-text {
     left: 40%;
 }
 
-div#dragme {
-    position: absolute;
-    z-index: 9;
-    cursor: move;
-}
-
-img#drag {
-    position: absolute;
-    top: 25%;
-    left: 50%;
-    width: 100px;
-    height: auto;
-}
 
 div.swapping-text {
     overflow: hidden;
