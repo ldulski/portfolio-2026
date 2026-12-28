@@ -377,7 +377,6 @@ div#quote {
     letter-spacing: 0.2em;
 }
 
-
 blockquote {
     font-family: var(--font-headers);
     font-size: var(--h3);
@@ -390,6 +389,15 @@ blockquote {
 span.standout-text {
     font-family: var(--font-headers);
     font-style: italic;
+    color: var(--cherry);
+}
+
+li.content {
+    font-family: var(--font-headers);
+    font-size: var(--h3);
+    font-style: italic;
+    font-weight: 500;
+    line-height: 1.75rem;
     color: var(--cherry);
 }
 
