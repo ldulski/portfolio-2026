@@ -338,7 +338,8 @@ p.subheader-large {
     font-weight: 500;
     line-height: 1.75rem;
 }
-p.subheader-medium{
+
+p.subheader-medium {
     font-family: var(--font-body);
     font-size: var(--h6);
     font-weight: 500;
@@ -541,8 +542,37 @@ div.hero-text {
     left: 40%;
 }
 
-ul.text-content{
+ul.text-content {
     list-style: none;
+    animation: animate 10s infinite;
+}
+
+li.content {
+    color: magenta;
+}
+
+@keyframes animate {
+
+    0%,
+    12.66%,
+    100% {
+        transform: translate3d(0, 0, 0, );
+    }
+
+    16.66%,
+    29.32% {
+        transform: translate3d(0, -25%, 0, );
+    }
+
+    33.32%,
+    45.98% {
+        transform: translate3d(0, -50%, 0, );
+    }
+
+    49.98%,
+    62.68% {
+        transform: translate3d(0, -75%, 0, );
+    }
 }
 
 div.project-container {
