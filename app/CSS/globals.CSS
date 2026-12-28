@@ -338,6 +338,12 @@ p.subheader-large {
     font-weight: 500;
     line-height: 1.75rem;
 }
+p.subheader-medium{
+    font-family: var(--font-body);
+    font-size: var(--h6);
+    font-weight: 500;
+    line-height: 1.75rem;
+}
 
 p.subheader-small {
     font-family: var(--font-body);
@@ -533,6 +539,10 @@ div.hero-text {
     position: absolute;
     top: 25%;
     left: 40%;
+}
+
+ul.text-content{
+    list-style: none;
 }
 
 div.project-container {
