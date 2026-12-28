@@ -544,12 +544,13 @@ section.hero-image {
     padding: 32px;
 }
 
-/* div.hero-text {} */
-
-div.swapping-text {
+div.hero-text {
     position: absolute;
     top: 25%;
     left: 40%;
+}
+
+div.swapping-text {
     overflow: hidden;
 }
 
