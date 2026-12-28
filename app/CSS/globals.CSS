@@ -557,10 +557,15 @@ div.swapping-text {
 ul.text-content {
     list-style: none;
     animation: animate 10s infinite;
+    margin-top: 0;
+    padding-left: 0;
+
 }
 
 li.content {
-    color: magenta;
+    color: var(--cherry);
+    line-height: 40px;
+    margin: 0;
 }
 
 @keyframes animate {
