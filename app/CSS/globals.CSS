@@ -519,13 +519,17 @@ a.btn-primary {
 }
 
 /* project section */
-section.hero {
-    display: flex;
-    flex-flow: row nowrap;
-    align-items: center;
+section.hero-image {
     background-image: url(../images/Portfolio_Hero.png);
-    background-size: contain;
+    background-size: cover;
     background-repeat: no-repeat;
+    background-position: center;
+}
+
+div.hero-text{
+    position: absolute;
+    top: 50%;
+    left: 150%;
 }
 
 
