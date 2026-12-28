@@ -550,6 +550,11 @@ div.hero-text {
     left: 40%;
 }
 
+img.drag-me {
+    width: 150px;
+    height: auto;
+}
+
 div.swapping-text {
     overflow: hidden;
 }
