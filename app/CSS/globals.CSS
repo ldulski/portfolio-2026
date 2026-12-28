@@ -550,7 +550,7 @@ div.hero-text {
     left: 40%;
 }
 
-div.drag-me {
+div#dragme {
     position: absolute;
     z-index: 9;
     cursor: move;
