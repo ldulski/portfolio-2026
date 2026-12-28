@@ -339,10 +339,9 @@ p.subheader-large {
     line-height: 1.75rem;
 }
 
-p.subheader-medium,
-li.content.subheader-medium {
-    font-family: var(--font-body);
-    font-size: var(--h6);
+p.subheader-medium {
+    font-family: var(--font-headers);
+    font-size: var(--h4);
     font-weight: 500;
     line-height: 1.75rem;
 }
@@ -545,13 +544,12 @@ section.hero-image {
     padding: 32px;
 }
 
-div.hero-text {
+/* div.hero-text {} */
+
+div.swapping-text {
     position: absolute;
     top: 25%;
     left: 40%;
-}
-
-div.swapping-text {
     overflow: hidden;
 }
 
