@@ -358,7 +358,7 @@ p.subheader-small {
 p.caption {
     font-family: var(--font-body);
     font-size: var(--caption);
-    style: italic;
+    font-style: italic;
     margin: 1rem 0;
     line-height: 1.25rem;
 }
