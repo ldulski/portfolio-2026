@@ -550,6 +550,19 @@ div.hero-text {
     left: 40%;
 }
 
+div#dragme {
+    position: absolute;
+    z-index: 9;
+    cursor: move;
+}
+
+img#drag {
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    width: 100px;
+    height: auto;
+}
 
 div.swapping-text {
     overflow: hidden;
