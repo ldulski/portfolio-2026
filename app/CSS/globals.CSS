@@ -554,6 +554,8 @@ div#dragme {
     position: absolute;
     z-index: 9;
     cursor: move;
+    top: 5%;
+    left:75%;
 }
 
 img#drag {
