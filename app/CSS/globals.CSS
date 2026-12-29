@@ -378,7 +378,7 @@ div#quote {
 
 blockquote {
     font-family: var(--font-headers);
-    font-size: var(--h3);
+    font-size: var(--h4);
     font-weight: 600;
     font-style: italic;
     padding-left: 1rem;
@@ -555,7 +555,7 @@ div#dragme {
     z-index: 9;
     cursor: move;
     top: 5%;
-    left:75%;
+    left: 75%;
 }
 
 img#drag {
@@ -1106,7 +1106,7 @@ div.flex-child-02 {
 }
 
 div.flex-child-03 {
-    max-width: 53.125rem;
+    max-width: 50rem;
     height: auto;
 }
 
