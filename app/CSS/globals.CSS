@@ -229,11 +229,9 @@ body {
     }
 
     audio {
-        /* Our classical border treatment */
         border: 1.5px solid var(--matcha);
-        border-radius: 0;
+        border-radius: 1rem;
         background-color: var(--matcha);
-        /* Smooth colour transitions for dark mode */
         transition: border-color 0.25s ease, background-color 0.25s ease;
     }
 
