@@ -230,7 +230,7 @@ body {
 
     audio {
         border: 1.5px solid var(--matcha);
-        border-radius: 1rem;
+        border-radius: 2rem;
         background-color: var(--matcha);
         transition: border-color 0.25s ease, background-color 0.25s ease;
     }
